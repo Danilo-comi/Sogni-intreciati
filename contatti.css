@@ -57,14 +57,81 @@ a {
 
 /* fino a qui si può usare su tutti i css, è lo sfondo e i tasti di navigazione in alto */
 
+.contatti-social {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  align-items: center;
+  justify-content: center;
+  
+}
 
+.social-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  text-decoration: none;
+  color: #363535;
+  /* Antracite su sfondo chiaro */
+  font-size: 30px;
+  transition: color 0.2s ease, transform 0.2s ease;
+}
 
+.social-link:hover {
+  color: #A46B66;
+  /* Terracotta al passaggio del mouse */
+  transform: translateY(-2px);
+}
 
+.social-link svg {
+  width: 22px;
+  height: 22px;
+  flex-shrink: 0;
+}
 
+/* Variante opzionale se inserisci il blocco dentro il footer scuro */
+.footer .social-link {
+  color: #EDE5DD;
+  /* Cream su sfondo scuro */
+}
 
+.footer .social-link:hover {
+  color: #A46B66;
+}
 
+@media (max-width: 560px) {
+  .contatti-social {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 14px;
+  }
+}
 
+.orario {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  margin: 80px;
+}
 
+.orario p {
+  font-size: 30px;
+}
+
+h1 {
+  font-size: 60px;
+}
+
+img{  display: grid;
+  justify-content: center;
+  width: 100%;
+  max-width: 700px;
+  /* Puoi ridimensionare il box modificando questo valore */
+  margin: 0 auto;
+  position: relative;
+  /* Centra il box nella pagina */
+  margin-top: 20px;}
 
 
 
