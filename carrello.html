@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Carrello - Sogni Intrecciati</title>
+  <link rel="stylesheet" href="css/style-base.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1>Sogni Intrecciati</h1>
+    <nav aria-label="Navigazione principale">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="accessori.html">Accessori</a></li>
+        <li><a href="carrello.html" aria-current="page">Carrello</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section id="carrello" class="carrello-box" aria-label="Riepilogo carrello">
+      <div class="carrello-header">
+        <h2>Il tuo carrello</h2>
+        <span class="carrello-badge">0</span>
+      </div>
+
+      <ul class="carrello-lista">
+        <li class="carrello-vuoto">Il carrello è al momento vuoto.</li>
+      </ul>
+
+      <div class="carrello-footer">
+        <div class="carrello-totale">
+          <span>Totale</span>
+          <strong>0,00 €</strong>
+        </div>
+        <p class="carrello-nota">Torna agli <a href="accessori.html">accessori</a> per aggiungere un articolo.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; Sogni Intrecciati</p>
+  </footer>
+
+  <!-- Quando inizierai JS su The Odin Project, collegherai qui lo script: -->
+  <!-- <script src="carrello.js"></script> -->
+</body>
+</html>

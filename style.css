@@ -16,20 +16,7 @@ body {
   font-family: "Photoshoot", sans-serif;
 }
 
-a {
-  text-decoration: none;
-  /* toglie la sottolineatura */
-  border: none;
-  /* toglie il bordo*/
-  border-radius: 10px;
-  background-color: transparent;
-  color: red;
-  font-size: 24px;
-  box-sizing: border-box;
-  margin-inline: 10px;
-  font-family: "Photoshoot", sans-serif;
-  transition: opacity 0.2s ease;
-}
+
 
 /* ==========================================================================
    4. LINK E MENU DI NAVIGAZIONE
@@ -40,7 +27,7 @@ a {
   border: none;
   border-radius: 10px;
   background-color: transparent;
-  color: red;
+color: #000000  ;
   font-size: 24px;
   margin-inline: 10px;
   font-family: "Photoshoot", sans-serif;
