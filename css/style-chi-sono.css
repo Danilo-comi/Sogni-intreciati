@@ -7,8 +7,6 @@
 
 /* ==========================================================================
    2. RESET BASE E LISTE
-   Fa sì che bordi e padding rientrino nella larghezza impostata (box-sizing)
-   e rimuove i pallini/numeri predefiniti da liste puntate e numerate.
    ========================================================================== */
 *,
 *::before,
@@ -25,8 +23,6 @@ ol {
 
 /* ==========================================================================
    3. SFONDO E STILI GENERALI DELLA PAGINA (BODY)
-   Imposta sfondo crema, pattern a puntini SVG ripetuto, font principale,
-   colore testo e blocco dello scorrimento orizzontale.
    ========================================================================== */
 body {
   background-color: #EDE5DD;
@@ -41,18 +37,21 @@ body {
 
 /* ==========================================================================
    4. LINK E MENU DI NAVIGAZIONE
-   Definisce l'aspetto dei link (<a>) e centra le due righe del menu superiore.
    ========================================================================== */
 a {
   text-decoration: none;
   border: none;
   border-radius: 10px;
   background-color: transparent;
-  color: red;
-  font-size: 24px;
+  color: #38312C;
+  font-size: clamp(18px, 2vw, 24px);
   margin-inline: 10px;
   font-family: "Photoshoot", sans-serif;
   transition: opacity 0.2s ease;
+}
+
+a:hover {
+  opacity: 0.7;
 }
 
 .bottoni {
@@ -75,8 +74,6 @@ a {
 
 /* ==========================================================================
    5. BANNER PRINCIPALE CON TESTO SOVRAPPOSTO
-   Usa una griglia a una cella (.mio-banner) per sovrapporre il titolo <h1>
-   sopra l'immagine del cestino mantenendo tutto centrato.
    ========================================================================== */
 .mio-banner {
   display: grid;
@@ -123,10 +120,12 @@ a {
   flex-direction: column;
   justify-content: center;
   align-items: center;
-  max-width: 90%;
+  max-width: 900px;
+  width: 90%;
   font-size: clamp(18px, 2.5vw, 30px);
-  margin: auto;
+  margin: 40px auto;
   text-align: center;
+  line-height: 1.5;
 }
 
 .hero {
@@ -190,7 +189,12 @@ a {
   margin: auto;
   padding: 30px 20px;
   text-align: center;
-  color: black;
+  color: #38312C;
+}
+
+.recensione .testo {
+  width: 100%;
+  max-width: 900px;
 }
 
 .recensione h2 {

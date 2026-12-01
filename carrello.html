@@ -1,24 +1,35 @@
 <!DOCTYPE html>
 <html lang="it">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Carrello - Sogni Intrecciati</title>
-  <link rel="stylesheet" href="css/style-base.css">
-  <link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="css/carrello.css">
+<link rel="stylesheet" href="css/style-base.css">
+<link rel="stylesheet" href="css/style.css">
 </head>
+
 <body>
 
-  <header>
-    <h1>Sogni Intrecciati</h1>
-    <nav aria-label="Navigazione principale">
-      <ul>
-        <li><a href="index.html">Home</a></li>
-        <li><a href="accessori.html">Accessori</a></li>
-        <li><a href="carrello.html" aria-current="page">Carrello</a></li>
-      </ul>
+   <header class="bottoni">
+    <nav class="banner-sopra" aria-label="Navigazione principale">
+      <a href="index.html">Home</a>
+      <a href="chi-sono.html">Chi Sono</a>
+      <a href="materiali.html">Materiali</a>
+      <a href="Prodotti/Cestino.html">Prodotti</a>
+    </nav>
+
+    <h1 class="titolo-header">CARRELLO</h1>
+
+    <nav class="banner-sotto" aria-label="Navigazione secondaria">
+      <a href="accessori.html">Accessori</a>
+      <a href="buoni-regalo.html">Buoni regalo</a>
+      <a href="contatti.html">Contatti/Social</a>
+      <a href="carrello.html" aria-current="page">Carrello</a>
     </nav>
   </header>
+
 
   <main class="container">
     <section id="carrello" class="carrello-box" aria-label="Riepilogo carrello">
@@ -35,17 +46,22 @@
         <div class="carrello-totale">
           <span>Totale</span>
           <strong>0,00 €</strong>
-        </div>
-        <p class="carrello-nota">Torna agli <a href="accessori.html">accessori</a> per aggiungere un articolo.</p>
-      </div>
+    
     </section>
   </main>
 
-  <footer>
-    <p>&copy; Sogni Intrecciati</p>
-  </footer>
-
+ <footer class="footer">
+        <div class="legali">
+            <a href="privacy-police.html">Privacy</a>
+            <a href="cookie-police.html">Cookie</a>
+            <a href="termini-condizioni.html">Termini e Condizioni</a>
+        </div>
+        <div class="registro">
+            <p>© 2026 Sogniintrecciati</p>
+        </div>
+    </footer>
   <!-- Quando inizierai JS su The Odin Project, collegherai qui lo script: -->
   <!-- <script src="carrello.js"></script> -->
 </body>
+
 </html>

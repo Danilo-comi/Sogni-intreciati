@@ -6,6 +6,15 @@
   --colore-terracotta: #A46B66;
   --colore-cream: #EDE5DD;
   --colore-bianco: #ffffff;
+  --font-principale: 'Photoshoot', system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+
+@font-face {
+  font-family: 'Photoshoot';
+  src: url('font/Photoshoot.woff2') format('woff2');
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
 }
 
 * {
@@ -21,7 +30,7 @@ html {
 body {
   background-color: var(--colore-cream);
   color: var(--colore-antracite);
-  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  font-family: var(--font-principale);
   line-height: 1.6;
   min-height: 100vh;
   display: flex;
@@ -45,66 +54,70 @@ main {
 /* =========================================
    2. HEADER E NAVIGAZIONE
    ========================================= */
-header {
-  background-color: var(--colore-cream);
-  border-bottom: 1px solid rgba(164, 107, 102, 0.35);
-  padding: 16px 24px;
+.bottoni {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  padding: 25px 20px;
+  gap: 15px;
+}
+
+.banner-sopra,
+.banner-sotto {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
-  justify-content: space-between;
-  gap: 16px;
+  gap: 5px;
+  margin: 0;
 }
 
-header h1,
-.logo {
-  font-size: 1.5rem;
-  color: var(--colore-antracite);
+.bottoni a {
   text-decoration: none;
-}
-
-nav ul {
-  list-style: none;
-  display: flex;
-  flex-wrap: wrap;
-  gap: 20px;
-}
-
-nav a {
   color: var(--colore-antracite);
-  text-decoration: none;
+  font-size: 24px;
   font-weight: 500;
+  margin-inline: 10px;
   padding: 4px 2px;
-  transition: color 0.2s ease;
+  font-family: var(--font-principale);
+  border-bottom: 2px solid transparent;
+  transition: color 0.2s ease, border-color 0.2s ease;
 }
 
-nav a:hover,
-nav a[aria-current="page"] {
+.bottoni a:hover,
+.bottoni a[aria-current="page"] {
   color: var(--colore-terracotta);
   border-bottom: 2px solid var(--colore-terracotta);
+  opacity: 1;
 }
 
 /* =========================================
    3. FOOTER E CONTATTI
    ========================================= */
-footer {
+footer,
+.footer {
   background-color: var(--colore-cream);
   color: var(--colore-antracite);
   border-top: 1px solid rgba(164, 107, 102, 0.35);
   padding: 28px 24px;
   margin-top: 40px;
   text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
 }
 
-.footer-contatti {
+.footer-contatti,
+.legali {
   display: flex;
   flex-wrap: wrap;
   justify-content: center;
   gap: 20px;
-  margin-bottom: 16px;
 }
 
-.footer-contatti a {
+.footer-contatti a,
+.legali a {
   color: var(--colore-antracite);
   text-decoration: none;
   display: inline-flex;
@@ -113,129 +126,14 @@ footer {
   transition: color 0.2s ease;
 }
 
-.footer-contatti a:hover {
+.footer-contatti a:hover,
+.legali a:hover {
   color: var(--colore-terracotta);
 }
 
 /* =========================================
-   4. ADATTAMENTO SMARTPHONE
+   4. PULSANTE CARRELLO FLOTTANTE (GLOBALE)
    ========================================= */
-@media (max-width: 768px) {
-  header {
-    flex-direction: column;
-    text-align: center;
-    padding: 16px;
-  }
-
-  nav ul {
-    justify-content: center;
-    gap: 14px;
-  }
-
-  main {
-    padding: 16px;
-  }
-}/* =========================================
-   5. RIQUADRO CARRELLO E PULSANTE FLOTTANTE
-   ========================================= */
-#carrello {
-  scroll-margin-top: 24px;
-}
-
-.carrello-box {
-  background-color: var(--colore-cream);
-  color: var(--colore-antracite);
-  border: 1px solid var(--colore-terracotta);
-  border-radius: 12px;
-  padding: 20px;
-  max-width: 420px;
-  width: 100%;
-  box-shadow: 0 6px 18px rgba(54, 53, 53, 0.08);
-}
-
-.carrello-header {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  padding-bottom: 12px;
-  border-bottom: 1px solid rgba(164, 107, 102, 0.35);
-}
-
-.carrello-header h2,
-.carrello-header h3 {
-  font-size: 1.2rem;
-  color: var(--colore-antracite);
-}
-
-.carrello-badge {
-  background-color: var(--colore-terracotta);
-  color: var(--colore-cream);
-  font-weight: 700;
-  font-size: 0.9rem;
-  min-width: 28px;
-  height: 28px;
-  padding: 0 8px;
-  border-radius: 999px;
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-}
-
-.carrello-lista {
-  list-style: none;
-  margin: 16px 0;
-  padding: 0;
-  display: flex;
-  flex-direction: column;
-  gap: 10px;
-}
-
-.carrello-lista li {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 12px;
-  padding: 10px 12px;
-  background-color: var(--colore-bianco);
-  border-radius: 8px;
-}
-
-.carrello-lista li.carrello-vuoto {
-  justify-content: center;
-  background-color: transparent;
-  opacity: 0.8;
-  font-style: italic;
-  padding: 16px 8px;
-}
-
-.carrello-footer {
-  padding-top: 12px;
-  border-top: 1px solid rgba(164, 107, 102, 0.35);
-}
-
-.carrello-totale {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  font-size: 1.1rem;
-}
-
-.carrello-totale strong {
-  color: var(--colore-terracotta);
-  font-size: 1.25rem;
-}
-
-.carrello-nota {
-  margin-top: 8px;
-  font-size: 0.85rem;
-  opacity: 0.85;
-}
-
-.carrello-nota a {
-  color: var(--colore-terracotta);
-  font-weight: 600;
-}
-
 .carrello-flottante {
   position: fixed;
   right: 20px;
@@ -251,6 +149,7 @@ footer {
   align-items: center;
   justify-content: center;
   text-decoration: none;
+  font-size: 24px;
   box-shadow: 0 8px 20px rgba(54, 53, 53, 0.22);
   transition: transform 0.2s ease, background-color 0.2s ease;
 }
@@ -270,6 +169,7 @@ footer {
   border-radius: 999px;
   background-color: var(--colore-terracotta);
   color: var(--colore-cream);
+  font-family: system-ui, -apple-system, sans-serif;
   font-size: 0.75rem;
   font-weight: 700;
   display: inline-flex;
@@ -281,10 +181,41 @@ footer {
   background-color: var(--colore-antracite);
 }
 
+/* =========================================
+   5. ADATTAMENTO SMARTPHONE
+   ========================================= */
 @media (max-width: 768px) {
-  .carrello-box {
-    max-width: 100%;
-    padding: 16px;
+  .bottoni {
+    flex-direction: row;
+    flex-wrap: nowrap;
+    justify-content: space-between;
+    align-items: flex-start;
+    padding: 16px 12px;
+    gap: 8px;
+  }
+
+  .banner-sopra,
+  .banner-sotto {
+    width: 48%;
+    gap: 6px 8px;
+  }
+
+  .banner-sopra {
+    justify-content: flex-start;
+  }
+
+  .banner-sotto {
+    justify-content: flex-end;
+  }
+
+  .bottoni a {
+    font-size: 15px;
+    margin-inline: 4px;
+    white-space: nowrap;
+  }
+
+  main {
+    padding: 20px 16px;
   }
 
   .carrello-flottante {

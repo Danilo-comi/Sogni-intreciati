@@ -1,0 +1,164 @@
+@import url('style-base.css');
+
+/* =========================================
+   PAGINA CARRELLO (BOX CENTRATA E TOTALE)
+   ========================================= */
+main {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+#carrello {
+  scroll-margin-top: 24px;
+  width: 100%;
+  margin: auto 0;
+}
+
+.carrello-box {
+  background-color: #F6F1EC;
+  color: var(--colore-antracite);
+  border: 1.5px solid var(--colore-terracotta);
+  border-radius: 14px;
+  padding: 28px;
+  width: min(92%, 600px);
+  min-height: 380px;
+  margin: 40px auto;
+  display: flex;
+  flex-direction: column;
+  box-shadow: 0 6px 18px rgba(54, 53, 53, 0.08);
+}
+
+.carrello-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-bottom: 14px;
+  border-bottom: 1px solid rgba(164, 107, 102, 0.35);
+}
+
+.carrello-header h2,
+.carrello-header h3 {
+  font-size: 1.4rem;
+  color: var(--colore-antracite);
+}
+
+.carrello-badge {
+  background-color: var(--colore-terracotta);
+  color: var(--colore-cream);
+  font-weight: 700;
+  font-size: 0.95rem;
+  min-width: 30px;
+  height: 30px;
+  padding: 0 8px;
+  border-radius: 999px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.carrello-lista {
+  list-style: none;
+  margin: 20px 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  flex: 1; /* Occupa lo spazio centrale così il totale resta sempre in fondo */
+}
+
+.carrello-lista li {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 12px 16px;
+  background-color: var(--colore-bianco);
+  border-radius: 8px;
+}
+
+.carrello-lista li.carrello-vuoto {
+  justify-content: center;
+  align-items: center;
+  flex: 1;
+  background-color: transparent;
+  opacity: 0.8;
+  font-style: italic;
+  padding: 24px 8px;
+}
+
+.carrello-footer {
+  margin-top: auto; /* Ancora sempre il totale in fondo alla scatola */
+  padding-top: 16px;
+  border-top: 1px solid rgba(164, 107, 102, 0.35);
+}
+
+.carrello-totale {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 1.2rem;
+}
+
+.carrello-totale strong {
+  color: var(--colore-terracotta);
+  font-size: 1.35rem;
+}
+
+.carrello-nota {
+  margin-top: 10px;
+  font-size: 0.9rem;
+  opacity: 0.85;
+}
+
+.carrello-nota a {
+  color: var(--colore-terracotta);
+  font-weight: 600;
+}
+
+/* =========================================
+   TITOLO CENTRATO NELL'HEADER (TRA GLI 8 LINK)
+   ========================================= */
+.banner-sopra,
+.banner-sotto {
+  flex: 1; /* Fa occupare lo stesso spazio a sinistra e a destra */
+}
+
+.banner-sopra {
+  justify-content: flex-start;
+}
+
+.banner-sotto {
+  justify-content: flex-end;
+}
+
+.titolo-header {
+  font-size: clamp(28px, 4vw, 46px);
+  color: var(--colore-antracite);
+  margin: 0;
+  padding-inline: 16px;
+  text-align: center;
+  line-height: 1;
+  flex-shrink: 0; /* Impedisce al titolo di andare a capo su PC */
+}
+
+@media (max-width: 768px) {
+  .bottoni {
+    flex-wrap: wrap; /* Permette al titolo di posizionarsi ordinatamente su telefono */
+  }
+
+  .titolo-header {
+    order: 1;        /* Su smartphone mette il titolo centrato sopra gli 8 link */
+    width: 100%;
+    margin-bottom: 10px;
+    font-size: 28px;
+  }
+}
+
+
+@media (max-width: 768px) {
+  .carrello-box {
+    min-height: 300px;
+    padding: 20px;
+  }
+}

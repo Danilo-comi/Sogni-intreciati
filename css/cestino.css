@@ -1,19 +1,19 @@
 /* ==========================================================================
    1. FONT PERSONALIZZATO
-   Carica il font "Photoshoot" dalla cartella Font/ e mostra subito un font
-   di riserva finché il file non è pronto (font-display: swap).
    ========================================================================== */
-@font-face {
+@import url('../css/style-base.css');
+
+
+   @font-face {
   font-family: 'Photoshoot';
   src: url('Font/Photoshoot.woff2') format('woff2');
   font-style: normal;
   font-display: swap;
 }
 
+
 /* ==========================================================================
    2. RESET BASE E LISTE
-   Fa sì che bordi e padding rientrino nella larghezza impostata (box-sizing)
-   e rimuove i pallini/numeri predefiniti da liste puntate e numerate.
    ========================================================================== */
 *,
 *::before,
@@ -30,8 +30,6 @@ ol {
 
 /* ==========================================================================
    3. SFONDO E STILI GENERALI DELLA PAGINA (BODY)
-   Imposta sfondo crema, pattern a puntini SVG ripetuto, font principale,
-   colore testo e blocco dello scorrimento orizzontale.
    ========================================================================== */
 body {
   background-color: #EDE5DD;
@@ -46,20 +44,22 @@ body {
 
 /* ==========================================================================
    4. LINK E MENU DI NAVIGAZIONE
-   Definisce l'aspetto dei link (<a>) e centra le due righe del menu superiore.
    ========================================================================== */
 a {
   text-decoration: none;
   border: none;
   border-radius: 10px;
   background-color: transparent;
-  color: red;
-  font-size: 24px;
+  color: #38312C;
+  font-size: clamp(18px, 2vw, 24px);
   margin-inline: 10px;
   font-family: "Photoshoot", sans-serif;
   transition: opacity 0.2s ease;
 }
 
+a:hover {
+  opacity: 0.7;
+}
 
 .bottoni {
   display: flex;
@@ -81,8 +81,6 @@ a {
 
 /* ==========================================================================
    5. BANNER PRINCIPALE CON TESTO SOVRAPPOSTO
-   Usa una griglia a una cella (.mio-banner) per sovrapporre il titolo <h1>
-   sopra l'immagine del cestino mantenendo tutto centrato.
    ========================================================================== */
 .mio-banner {
   display: grid;
@@ -92,7 +90,7 @@ a {
   position: relative;
 }
 
-.mio-banner>* {
+.mio-banner > * {
   grid-column: 1;
   grid-row: 1;
 }
@@ -123,22 +121,21 @@ a {
 
 /* ==========================================================================
    6. TITOLI E PARAGRAFI
-   Imposta dimensioni e centratura per paragrafi e sottotitoli (h2, h3).
    ========================================================================== */
 p {
-  font-size: 24px;
+  font-size: clamp(18px, 2.5vw, 24px);
   margin: 8px 0;
 }
 
 h2 {
-  font-size: 40px;
+  font-size: clamp(28px, 4vw, 40px);
   margin: 24px 0 14px 0;
   text-align: center;
   width: 100%;
 }
 
 h3 {
-  font-size: 32px;
+  font-size: clamp(24px, 3.5vw, 32px);
   margin: 20px 0 12px 0;
   text-align: center;
   width: 100%;
@@ -146,8 +143,6 @@ h3 {
 
 /* ==========================================================================
    7. CONTENITORI DELLE SEZIONI PRINCIPALI
-   Centra tutte le sezioni della pagina e imposta una larghezza massima
-   leggibile con padding laterale.
    ========================================================================== */
 .hero,
 .dimensioni,
@@ -167,8 +162,6 @@ h3 {
 
 /* ==========================================================================
    8. SEZIONE MODELLI (.hero)
-   Dispone i modelli in colonna centrata; ogni riga tiene foto, nome e
-   pulsante allineati sulla stessa linea al centro dello schermo.
    ========================================================================== */
 .hero {
   max-width: 700px;
@@ -212,8 +205,6 @@ h3 {
 
 /* ==========================================================================
    9. LAYOUT FOTO A SINISTRA + CONTENUTI A DESTRA
-   Crea un contenitore centrato con una colonna di foto a sinistra e i
-   dettagli/dimensioni/elenchi a destra.
    ========================================================================== */
 .sezione-con-foto {
   display: flex;
@@ -267,35 +258,40 @@ h3 {
 }
 
 /* ==========================================================================
-   10. PULSANTI ("Aggiungi al carrello")
-   Stile blu, bordi arrotondati, cursore a manina e leggero feedback al
-   passaggio del mouse o al clic.
+   10. PULSANTI IN TINTA CON IL CARRELLO (AVORIO E TERRACOTTA)
    ========================================================================== */
 button {
-  border: 1px solid #0e0d0d;
-  padding: 10px 18px;
-  text-align: center;
-  border-radius: 10px;
-  background-color: rgb(21, 143, 250);
-  color: #ffffff;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  background-color: #F6F1EC;
+  color: #38312C;
+  border: 1.5px solid #A46B66;
+  border-radius: 20px;
+  min-height: 42px;
+  padding: 8px 18px;
   font-family: "Photoshoot", sans-serif;
-  font-size: 18px;
+  font-size: 20px;
+  line-height: 1;
   cursor: pointer;
-  transition: background-color 0.2s ease, transform 0.1s ease;
+  box-shadow: 0 2px 6px rgba(56, 49, 44, 0.08);
+  transition: transform 0.15s ease, background-color 0.2s ease, color 0.2s ease, box-shadow 0.2s ease;
 }
 
 button:hover {
-  background-color: rgb(14, 118, 212);
+  background-color: #A46B66;
+  color: #EDE5DD;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 10px rgba(164, 107, 102, 0.28);
 }
 
 button:active {
-  transform: scale(0.98);
+  transform: scale(0.97);
 }
 
 /* ==========================================================================
    11. DIMENSIONI, PREZZI, DESCRIZIONI MATERIALI E CORDE
-   Organizza i blocchi delle misure, evidenzia i prezzi e impagina gli elenchi
-   puntati e numerati delle varianti/extra.
    ========================================================================== */
 .dim1,
 .dim2,
@@ -305,109 +301,190 @@ button:active {
   flex-direction: column;
   justify-content: center;
   align-items: center;
-  gap: 8px;
-  padding: 14px;
-  font-size: 22px;
+  gap: 6px;
+  padding: 12px 0;
+  width: 100%;
+  border-bottom: 1px solid rgba(56, 49, 44, 0.12);
+}
+
+.dim3,
+.bunny-dim:last-child {
+  border-bottom: none;
 }
 
 .prezzo {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 26px;
   font-weight: bold;
-  font-size: 24px;
-}
-
-.descrizioni,
-.corde {
-  font-size: 22px;
-}
-
-.descrizioni ul,
-.corde ul {
-  width: 100%;
+  color: #A46B66;
 }
 
 .descrizioni li,
-.corde li {
-  margin-bottom: 10px;
+.corde li,
+.spedizione li {
+  font-size: clamp(18px, 2.2vw, 22px);
+  margin: 10px 0;
+  line-height: 1.4;
 }
 
-.descrizioni ol,
-.corde ol {
-  margin-top: 10px;
-  padding-left: 0;
+.descrizioni ol {
+  margin-top: 12px;
   display: flex;
   flex-direction: column;
-  align-items: center;
+  gap: 10px;
 }
 
-.descrizioni ol li,
-.corde ol li {
+.descrizioni ol li {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
   justify-content: center;
   gap: 10px;
-  margin-bottom: 10px;
 }
 
 /* ==========================================================================
-   12. FOOTER
-   Centra i link legali (Privacy, Cookie, Termini e Condizioni) in fondo.
+   12. FINESTRELLA POP-UP (MODALE SCELTA MISURA)
    ========================================================================== */
-.footer {
+.modale-box {
+  background-color: #F6F1EC;
+  color: #38312C;
+  border: 2px solid #A46B66;
+  border-radius: 16px;
+  padding: 24px;
+  width: 90%;
+  max-width: 440px;
+  box-shadow: 0 12px 30px rgba(54, 53, 53, 0.25);
+  font-family: "Photoshoot", sans-serif;
+}
+
+.modale-box::backdrop {
+  background-color: rgba(54, 53, 53, 0.55);
+}
+
+.modale-header {
   display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-  gap: 16px;
-  padding: 30px 20px;
-  margin-top: 40px;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid rgba(164, 107, 102, 0.35);
+  padding-bottom: 12px;
+  margin-bottom: 16px;
 }
 
-.spedizione {
-  font-size: 25px;
+.modale-header h3 {
+  margin: 0;
+  text-align: left;
+  font-size: 26px;
+}
+
+.btn-chiudi {
+  min-height: 36px;
+  padding: 4px 12px;
+  font-size: 24px;
+  border-radius: 50%;
+}
+
+.modale-opzioni {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
 }
 
 /* ==========================================================================
-   13. RESPONSIVE (SCHERMI FINO A 768PX / TABLET E SMARTPHONE)
-   Impila foto e testi in verticale e centra le righe dei modelli per evitare
-   schiacciamenti sugli schermi più stretti.
+   13. CARRELLO FLOTTANTE E FOOTER
    ========================================================================== */
-@media (max-width: 900px) {
+.carrello-flottante {
+  position: fixed;
+  right: 20px;
+  bottom: 20px;
+  z-index: 999;
+  width: 58px;
+  height: 58px;
+  margin: 0;
+  border-radius: 50%;
+  background-color: #363535;
+  color: #EDE5DD;
+  border: 2px solid #A46B66;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  font-size: 24px;
+  box-shadow: 0 8px 20px rgba(54, 53, 53, 0.25);
+  transition: transform 0.2s ease, background-color 0.2s ease;
+}
 
-  .sezione-con-foto {
-    flex-direction: column;
-    align-items: center;
-  }
+.carrello-flottante:hover {
+  background-color: #A46B66;
+  color: #EDE5DD;
+  opacity: 1;
+  transform: translateY(-3px);
+}
 
-  .galleria-sinistra {
-    flex: none;
-    align-items: center;
-    width: 100%;
-  }
+.carrello-flottante-badge {
+  position: absolute;
+  top: -4px;
+  right: -4px;
+  min-width: 24px;
+  height: 24px;
+  padding: 0 6px;
+  border-radius: 999px;
+  background-color: #A46B66;
+  color: #EDE5DD;
+  font-family: system-ui, -apple-system, sans-serif;
+  font-size: 13px;
+  font-weight: 700;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: 2px solid #EDE5DD;
+}
 
-  .foto-sezione {
-    width: 100%;
-    max-width: 320px;
-    height: 180px;
-  }
-
-  .contenuto-destra {
-    width: 100%;
-  }
-
-  .hero .tondi,
-  .hero .ovali,
-  .hero .rettangolo,
-  .hero .bunny {
-    flex-direction: column;
-    justify-content: center;
-    text-align: center;
-  }
-
-
-  .banner-sopra,
-  .banner-sotto {
-    justify-content: center;
-    margin-top: 10px;
-    padding-top: 10px;
-  }
+.carrello-flottante:hover .carrello-flottante-badge {
+background-color: #363535;
+}
+.footer {
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: center;
+gap: 16px;
+padding: 30px 20px;
+margin-top: 40px;
+}
+/* ==========================================================================
+14. ADATTAMENTO SMARTPHONE
+========================================================================== */
+@media (max-width: 768px) {
+.hero .tondi,
+.hero .ovali,
+.hero .rettangolo,
+.hero .bunny {
+flex-direction: column;
+gap: 12px;
+padding: 12px;
+border-bottom: 1px solid rgba(56, 49, 44, 0.12);
+}
+.sezione-con-foto {
+flex-direction: column;
+}
+.galleria-sinistra {
+flex-direction: row;
+flex-wrap: wrap;
+justify-content: center;
+flex: none;
+width: 100%;
+}
+.foto-sezione {
+width: 45%;
+max-width: 200px;
+height: 140px;
+}
+.carrello-flottante {
+right: 16px;
+bottom: 16px;
+width: 52px;
+height: 52px;
+}
 }
