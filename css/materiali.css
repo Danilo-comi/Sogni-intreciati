@@ -1,55 +1,163 @@
 @import url('style-base.css');
-/* 2. Font Plus Jakarta Sans per tutto il corpo del sito */
-body {
-  font-family: 'Plus Jakarta Sans', sans-serif;
-  line-height: 1.6;
-  -webkit-font-smoothing: antialiased;
-}
-
-/* 3. Mantieni Photoshoot solo per i titoli */
-h1, h2, .titolo-photoshoot {
-  font-family: 'Photoshoot', cursive;
-  font-weight: normal;
-  line-height: 1.2;
-}
 
 /* =========================================
-   INTRO MATERIALI (TITOLO + DESCRIZIONE)
+   SCHEDA TECNICA MATERIALI (STILE GRAFICA)
    ========================================= */
-.intro-materiali {
+.materiali-container {
+    max-width: 960px;
+    margin: 24px auto 40px auto;
+    padding: 40px 36px;
+    background-color: #F7F1E7;
+    border: 1px solid #E3D7C5;
+    border-radius: 16px;
+    box-shadow: 0 8px 24px rgba(106, 75, 59, 0.06);
+}
+
+/* Intestazione affiancata: Titolo a sinistra + Coniglio a destra */
+.materiali-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+    margin-bottom: 28px;
+}
+
+.materiali-header h1 {
+    font-size: clamp(3.4rem, 7vw, 5.2rem);
+    color: #8A7A5D;
+    margin: 0;
+    flex: 1.2;
     text-align: center;
-    max-width: 820px;
-    margin: 20px auto 40px auto;
-    padding-inline: 16px;
+    line-height: 1.05;
 }
 
-.intro-materiali h1 {
-    font-size: clamp(38px, 6vw, 60px);
-    color: var(--colore-antracite);
-    margin-bottom: 16px;
-    line-height: 1.1;
+.materiali-hero-img {
+    flex: 1;
+    max-width: 320px;
 }
 
-.intro-materiali p {
-    font-size: clamp(18px, 2.5vw, 24px);
-    color: var(--colore-antracite);
-    line-height: 1.5;
+.materiali-hero-img img {
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 14px;
+}
+
+/* Paragrafi descrittivi (Corde, Basi in legno, Materassi) */
+.materiali-testo p {
+    font-size: clamp(15px, 1.8vw, 17px);
+    line-height: 1.7;
+    color: #4A3B32;
+    margin-bottom: 18px;
+}
+
+.materiali-testo strong {
+    color: #2E231D;
+    font-weight: 700;
+    letter-spacing: 0.3px;
+}
+
+/* Sezione affiancata: Testo Supporto Dondolo + Foto */
+.supporto-sezione {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 32px;
+    margin-top: 28px;
+    margin-bottom: 44px;
+    padding-top: 24px;
+    border-top: 1px dashed #D5C5B2;
+}
+
+.supporto-testo {
+    flex: 1.2;
+}
+
+.supporto-testo p {
+    margin-bottom: 10px;
+}
+
+.supporto-testo ul {
+    list-style-type: disc;
+    padding-left: 22px;
+    margin: 0;
+}
+
+.supporto-testo li {
+    font-size: clamp(15px, 1.8vw, 16.5px);
+    font-weight: 700;
+    line-height: 1.65;
+    color: #2E231D;
+    margin-bottom: 6px;
+}
+
+.supporto-immagine {
+    flex: 1;
+    max-width: 360px;
+    background-color: #FFFFFF;
+    padding: 12px;
+    border-radius: 12px;
+    border: 1px solid #E3D7C5;
+    box-shadow: 0 4px 12px rgba(106, 75, 59, 0.05);
+}
+
+.supporto-immagine img {
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 8px;
+}
+
+/* Cartella colori Bobbiny sopra la griglia */
+.bobbiny-banner {
+    max-width: 520px;
+    margin: 0 auto 32px auto;
+    background-color: #FFFFFF;
+    padding: 14px;
+    border-radius: 12px;
+    border: 1px solid #E3D7C5;
+}
+
+.bobbiny-banner img {
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 8px;
+}
+
+.didascalia-foto {
+    text-align: center;
+    font-size: 0.88rem;
+    color: #6A4B3B;
+    margin: 10px 0 0 0;
+    font-weight: 600;
 }
 
 /* =========================================
    GRIGLIA 25 COLORI (5 COLONNE PER RIGA)
    ========================================= */
+.sezione-colori {
+    padding-top: 32px;
+    border-top: 1px solid #DFD3C3;
+}
+
+.sezione-colori h2 {
+    text-align: center;
+    font-size: clamp(2.4rem, 5vw, 3.6rem);
+    color: var(--colore-antracite);
+    margin: 0 0 24px 0;
+}
+
 .galleria-colori {
     display: grid;
     grid-template-columns: repeat(5, 1fr);
-    /* 5 foto esatte per ogni riga */
     gap: 24px 18px;
     width: 100%;
     margin: 0 auto;
 }
 
 .colore-card {
-    background-color: #F6F1EC;
+    background-color: #FDFBF7;
     border: 1.5px solid rgba(164, 107, 102, 0.35);
     border-radius: 14px;
     padding: 12px;
@@ -69,65 +177,53 @@ h1, h2, .titolo-photoshoot {
 .colore-card img {
     width: 100%;
     aspect-ratio: 1 / 1;
-    /* Rende tutte le foto perfettamente quadrate e uniformi */
     object-fit: cover;
     border-radius: 10px;
     margin-bottom: 10px;
 }
 
 .colore-card p {
-    font-size: clamp(16px, 1.8vw, 20px);
+    font-size: clamp(15px, 1.6vw, 18px);
     color: var(--colore-antracite);
     margin: 0;
     line-height: 1.2;
+    font-weight: 500;
 }
 
+/* =========================================
+   RIQUADRATO STORIA / RICERCA MATERIALI
+   ========================================= */
 .contenitore-materiali {
     display: flex;
     flex-direction: row;
     justify-content: center;
     align-items: stretch;
-    /* Rende le due scatole esattamente alte uguali */
     gap: 24px;
-    max-width: 1100px;
-    margin: 40px auto 20px auto;
-    padding-inline: 16px;
+    margin: 44px auto 0 auto;
 }
 
-.cura-materiali,
 .ricerca-materiali {
     flex: 1;
-    /* 50% di larghezza ciascuna */
     text-align: center;
     color: antiquewhite;
+    background-color: #A46B66;
     border-radius: 14px;
     padding: 36px 28px;
     display: flex;
     flex-direction: column;
-    /* Mette il titolo h2 sopra e il paragrafo p sotto */
     justify-content: center;
     align-items: center;
     gap: 16px;
 }
 
-.cura-materiali {
-    background-color: #383737;
-}
-
-.ricerca-materiali {
-    background-color: #A46B66;
-}
-
-.cura-materiali h2,
 .ricerca-materiali h2 {
     font-size: clamp(24px, 3vw, 34px);
     line-height: 1.2;
     margin: 0;
 }
 
-.cura-materiali p,
 .ricerca-materiali p {
-    font-size: clamp(16px, 2vw, 22px);
+    font-size: clamp(16px, 2vw, 20px);
     line-height: 1.5;
     margin: 0;
 }
@@ -138,25 +234,47 @@ h1, h2, .titolo-photoshoot {
 @media (max-width: 900px) {
     .galleria-colori {
         grid-template-columns: repeat(3, 1fr);
-        /* 3 per riga su tablet */
+    }
+}
+
+@media (max-width: 768px) {
+    .materiali-container {
+        padding: 28px 20px;
+        margin-inline: 12px;
+    }
+
+    .materiali-header {
+        flex-direction: column-reverse;
+        text-align: center;
+        gap: 16px;
+    }
+
+    .materiali-hero-img {
+        max-width: 240px;
+    }
+
+    .supporto-sezione {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 20px;
+    }
+
+    .supporto-immagine {
+        max-width: 100%;
+    }
+
+    .contenitore-materiali {
+        flex-direction: column;
     }
 }
 
 @media (max-width: 560px) {
     .galleria-colori {
         grid-template-columns: repeat(2, 1fr);
-        /* 2 per riga su smartphone per non schiacciarle */
         gap: 14px;
     }
 
     .colore-card {
         padding: 8px;
-    }
-}
-
-/* Su smartphone le impila una sotto l'altra */
-@media (max-width: 768px) {
-    .contenitore-materiali {
-        flex-direction: column;
     }
 }

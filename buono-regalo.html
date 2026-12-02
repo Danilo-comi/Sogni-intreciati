@@ -5,16 +5,19 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Buono Regalo - Sogni Intrecciati</title>
-    <link rel="stylesheet" href="../css/buono-regalo.css">
-    <link rel="stylesheet" href="../css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="../css/style-base.css">
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/buono-regalo.css">
 </head>
 
 <body>
 
-        <header class="bottoni">
+    <header class="bottoni">
         <nav class="banner-sopra" aria-label="Navigazione principale">
-            <a href="index.html" aria-current="page">Home</a>
+            <a href="index.html">Home</a>
             <a href="chi-sono.html">Chi Sono</a>
             <a href="materiali.html">Materiali</a>
             <a href="Prodotti/Cestino.html">Prodotti</a>
@@ -22,46 +25,95 @@
         </nav>
         <nav class="banner-sotto" aria-label="Navigazione secondaria">
             <a href="accessori.html">Accessori</a>
-            <a href="buono-regalo.html">Buoni regalo</a>
+            <a href="buono-regalo.html" aria-current="page">Buoni regalo</a>
             <a href="contatti.html">Contatti/Social</a>
             <a href="carrello.html">Carrello</a>
         </nav>
     </header>
 
-    <div class="voucher-card">
-        <!-- Immagine del buono -->
-        <div class="voucher-image">
-            <img src="../immagini/buono-regalo-new.jpeg" alt="Buono Regalo Sogni Intrecciati">
-        </div>
-
-        <!-- Sezioni Dedica e Importo affiancate -->
-        <div class="voucher-details">
-            <div class="section dedication-section">
-                <label for="dedica">Dedica</label>
-                <div id="dedica" class="editable-box" contenteditable="true"
-                    data-placeholder="Scrivi qui la tua dedica per la destinataria..."></div>
+    <main>
+        <div class="voucher-card">
+            <!-- Immagine del buono -->
+            <div class="voucher-image">
+                <img src="../immagini/buono-regalo-new.jpeg" alt="Buono Regalo Sogni Intrecciati">
             </div>
 
-            <div class="section amount-section">
-                <label for="importo">Valore</label>
-                <div id="importo" class="editable-box amount-box" contenteditable="true" data-placeholder="20€"></div>
-            </div>
-        </div>
-
-        <!-- Nuova Sezione: Invio via Email -->
-        <div class="voucher-delivery">
-            <form class="delivery-form" action="#" method="post">
-                <label for="client-email">Invia il buono regalo via email</label>
-                <div class="input-group">
-                    <input type="email" id="client-email" name="email"
-                        placeholder="Inserisci l'email del destinatario..." required>
-                    <button type="submit" class="send-btn">Invia Buono</button>
+            <!-- Sezioni Dedica e Importo affiancate -->
+            <div class="voucher-details">
+                <div class="section dedication-section">
+                    <label for="dedica">Dedica</label>
+                    <div id="dedica" class="editable-box" contenteditable="true"
+                        data-placeholder="Scrivi qui la tua dedica per la destinataria..."></div>
                 </div>
-            </form>
-        </div>
-    </div>
 
-     <footer class="footer">
+                <div class="section amount-section">
+                    <label for="importo">Valore</label>
+                    <div id="importo" class="editable-box amount-box" contenteditable="true" data-placeholder="20€"></div>
+                </div>
+            </div>
+
+            <!-- Sezione 1: Invio via Email -->
+            <div class="voucher-delivery">
+                <form class="delivery-form" action="#" method="post">
+                    <label for="client-email">Invia il buono regalo via email</label>
+                    <div class="input-group">
+                        <input type="email" id="client-email" name="email"
+                            placeholder="Inserisci l'email del destinatario..." required>
+                        <button type="submit" class="send-btn">Invia Buono</button>
+                    </div>
+                </form>
+            </div>
+
+            <!-- Sezione 2: Invio in formato cartaceo con spedizione a 20€ -->
+            <div class="voucher-delivery voucher-paper-delivery">
+                <form class="delivery-form paper-form" action="#" method="post">
+                    <div class="paper-header">
+                        <span class="paper-title">Invia il buono in formato cartaceo</span>
+                        <span class="shipping-badge">Spedizione: 20,00 €</span>
+                    </div>
+
+                    <p class="paper-desc">
+                        Ricevi il buono stampato e curato nei dettagli direttamente all'indirizzo indicato.
+                        Costo di spedizione: <strong>20,00 €</strong>.
+                    </p>
+
+                    <div class="paper-fields">
+                        <div class="field-group">
+                            <label for="paper-recipient">Nome e cognome destinatario</label>
+                            <input type="text" id="paper-recipient" name="recipient_name"
+                                placeholder="Es. Giulia Rossi" required>
+                        </div>
+
+                        <div class="field-group">
+                            <label for="paper-address">Indirizzo di spedizione</label>
+                            <input type="text" id="paper-address" name="address"
+                                placeholder="Via / Piazza e numero civico" required>
+                        </div>
+
+                        <div class="field-row">
+                            <div class="field-group">
+                                <label for="paper-cap">CAP</label>
+                                <input type="text" id="paper-cap" name="cap"
+                                    placeholder="Es. 00100" required>
+                            </div>
+
+                            <div class="field-group">
+                                <label for="paper-city">Città e provincia</label>
+                                <input type="text" id="paper-city" name="city"
+                                    placeholder="Es. Roma (RM)" required>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="paper-submit-row">
+                        <button type="submit" class="send-btn">Richiedi spedizione cartacea (20,00 €)</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
         <div class="legali">
             <a href="privacy-police.html">Privacy</a>
             <a href="cookie-police.html">Cookie</a>

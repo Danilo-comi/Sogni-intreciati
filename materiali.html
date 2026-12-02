@@ -5,8 +5,14 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Materiali e Colori - Sogni Intrecciati</title>
-    <link rel="stylesheet" href="css/materiali.css">
+    <link rel="preconnect" href="https://googleapis.com">
+    <link rel="preconnect" href="https://gstatic.com" crossorigin>
+    <link href="https://googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+    
+   <link rel="stylesheet" href="css/style-base.css">
     <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/materiali.css">
 </head>
 
 <body>
@@ -27,168 +33,211 @@
         </nav>
     </header>
 
-    <main>
-        <!-- TITOLO E DESCRIZIONE MATERIALI -->
-        <section class="intro-materiali">
-            <h1>OLTRE A MANI E UNCINETTO: LA CORDA</h1>
+    <main class="materiali-container">
+
+        <!-- INTESTAZIONE CON TITOLO E IMMAGINE CONIGLIO -->
+        <section class="materiali-header">
+            <h1 class="titolo-photoshoot">Materiali</h1>
+            <div class="materiali-hero-img">
+                <img src="immagini/Coniglio .jpg" alt="Coniglio all'uncinetto Sogni Intrecciati">
+            </div>
+        </section>
+
+        <!-- SCHEDE TECNICHE DEI MATERIALI -->
+        <section class="materiali-testo">
             <p>
-                Utilizziamo esclusivamente corda in cotone riciclata, un materiale che rispetta sia la pelle delicata
-                dei vostri bambini sia l'ambiente. Ogni filo è certificato Oeko-Tex Standard 100, garantendo l'assenza
-                di sostanze nocive e la massima sicurezza per i vostri piccoli.
+                <strong>CORDE:</strong> Utilizzo esclusivamente corda in cotone riciclata, un materiale che rispetta sia
+                la pelle delicata dei vostri bambini sia l'ambiente. Ogni filo è certificato Oeko-Tex Standard 100,
+                garantendo l'assenza di sostanze nocive e la massima sicurezza per i vostri piccoli.
             </p>
+            <p>
+                Per mantenere i vostri prodotti sempre puliti e sicuri, consiglio una semplice pulizia con acqua calda e
+                sapone neutro. Questo metodo delicato assicura l'igiene senza compromettere l'integrità del materiale,
+                garantendo la lunga durata del prodotto.
+            </p>
+
+            <p>
+                <strong>BASI IN LEGNO:</strong> Le basi di cestini, fasciatoi e culle sono realizzate in legno di pioppo
+                naturale e prodotto in Italia, intagliate a laser secondo processi produttivi ecosostenibili.
+            </p>
+
+            <p>
+                <strong>MATERASSI:</strong> I materassi sono realizzati interamente in gommapiuma a celle aperte,
+                chiamata così per garantire sicurezza, traspirazione e comfort del bambino. È un prodotto italiano,
+                anallergico, antisoffoco e lavabile in lavatrice fino a 30°.
+                <br>
+                Viene venduto sfoderato, per cui consiglio di utilizzare i lenzuolini della navicella/carrozzina come
+                rivestimento (sono adattabili per ogni misura, sia per la 70x35, 70x40cm che per la 80x40).
+                <br>
+                Per il Fasciatoio, visto l'utilizzo, consiglio di utilizzare o una traversina cerata tra materasso e
+                lenzuolino o semplicemente le traversine usa e getta direttamente sopra il lenzuolino.
+            </p>
+
+            <!-- SEZIONE AFFIANCATA: TESTO + FOTO SUPPORTO DONDOLO -->
+            <div class="supporto-sezione">
+                <div class="supporto-testo">
+                    <p><strong>SUPPORTO DONDOLO:</strong></p>
+                    <ul>
+                        <li>Conforme alla norma di sicurezza BS EN 1466:2023</li>
+                        <li>È richiesto l'autoassemblaggio (istruzioni di montaggio all'interno del pacco)</li>
+                        <li>Dimensioni nella foto (Adatto sia per la misura 70x35cm che per la 80x35cm)</li>
+                        <li>Unico colore disponibile: LEGNO NATURALE</li>
+                    </ul>
+                </div>
+
+                <div class="supporto-immagine">
+                    <img src="immagini/supporto-dondolo-legno.jpg" alt="Supporto dondolo in legno con dimensioni">
+                    <p class="didascalia-foto">Misure: H 48,2 cm • L 76,5–83,5 cm • P 30–37 cm</p>
+                </div>
+            </div>
         </section>
 
-        <!-- GRIGLIA 25 COLORI (5 PER RIGA) -->
-        <section class="galleria-colori" aria-label="Palette 25 colori disponibili">
-            <div class="colore-card">
-                <img src="immagini/colori/avorio.jpg" alt="Avorio">
-                <p>Avorio</p>
-            </div>
-            <div class="colore-card">
-                <img src="immagini/colori/azzurro-polvere.jpg" alt="Azzurro Polvere">
-                <p>Azzurro Polvere</p>
-            </div>
-            <div class="colore-card">
-                <img src="immagini/colori/beige-nocciola-chiaro.jpg" alt="Beige Nocciola Chiaro">
-                <p>Beige Nocciola Chiaro</p>
-            </div>
-            <div class="colore-card">
-                <img src="immagini/colori/beige-rosato.jpg" alt="Beige Rosato">
-                <p>Beige Rosato</p>
-            </div>
-            <div class="colore-card">
-                <img src="immagini/colori/beige.jpg" alt="Beige">
-                <p>Beige</p>
-            </div>
+        <!-- GRIGLIA 25 COLORI + CARTELLA BOBBINY -->
+        <section class="sezione-colori">
+            <h2 class="titolo-photoshoot">I 25 Colori Disponibili</h2>
 
-            <div class="colore-card">
-                <img src="immagini/colori/bianco-sporco.jpg" alt="Bianco Sporco">
-                <p>Bianco Sporco</p>
-            </div>
-            <div class="colore-card">
-                <img src="immagini/colori/blu-navy.jpg" alt="Blu Navy">
-                <p>Blu Navy</p>
-            </div>
-            <div class="colore-card">
-                <img src="immagini/colori//blu-petrolio.scuro.jpg" alt="Blu Petrolio Scuro">
-                <p>Blu Petrolio Scuro</p>
-            </div>
-            <div class="colore-card">
-                <img src="immagini/colori/giallo-senape.jpg" alt="Giallo Senape">
-                <p>Giallo Senape</p>
-            </div>
-            <div class="colore-card">
-                <img src="immagini/colori/grigio-chiaro.jpg" alt="Grigio Chiaro">
-                <p>Grigio Chiaro</p>
-            </div>
 
-            <div class="colore-card">
-                <img src="immagini/colori/grigio-medio.jpg" alt="Grigio Medio">
-                <p>Grigio Medio</p>
-            </div>
-            <div class="colore-card">
-                <img src="immagini/colori/grigio-perla.jpg" alt="Grigio Perla">
-                <p>Grigio Perla</p>
-            </div>
-            <div class="colore-card">
-                <img src="immagini/colori/marrone-caramello.jpg" alt="Marrone Caramello">
-                <p>Marrone Caramello</p>
-            </div>
-            <div class="colore-card">
-                <img src="immagini/colori/nero.jpg" alt="Nero">
-                <p>Nero</p>
-            </div>
-            <div class="colore-card">
-                <img src="immagini/colori/rosa-antico.jpg" alt="Rosa Antico">
-                <p>Rosa Antico</p>
-            </div>
+            <div class="galleria-colori" aria-label="Palette 25 colori disponibili">
+                <div class="colore-card">
+                    <img src="immagini/colori/avorio.jpg" alt="Avorio">
+                    <p>Avorio</p>
+                </div>
+                <div class="colore-card">
+                    <img src="immagini/colori/azzurro-polvere.jpg" alt="Azzurro Polvere">
+                    <p>Azzurro Polvere</p>
+                </div>
+                <div class="colore-card">
+                    <img src="immagini/colori/beige-nocciola-chiaro.jpg" alt="Beige Nocciola Chiaro">
+                    <p>Beige Nocciola Chiaro</p>
+                </div>
+                <div class="colore-card">
+                    <img src="immagini/colori/beige-rosato.jpg" alt="Beige Rosato">
+                    <p>Beige Rosato</p>
+                </div>
+                <div class="colore-card">
+                    <img src="immagini/colori/beige.jpg" alt="Beige">
+                    <p>Beige</p>
+                </div>
 
-            <div class="colore-card">
-                <img src="immagini/colori/rosa-cipria.jpg" alt="Rosa Cipria">
-                <p>Rosa Cipria</p>
-            </div>
-            <div class="colore-card">
-                <img src="immagini/colori/rosa-confetto.jpg" alt="Rosa Confetto">
-                <p>Rosa Confetto</p>
-            </div>
-            <div class="colore-card">
-                <img src="immagini/colori/rosa-malva.jpg" alt="Rosa Malva">
-                <p>Rosa Malva</p>
-            </div>
-            <div class="colore-card">
-                <img src="immagini/colori/terracotta.jpg" alt="Terraotta">
-                <p>Terrecotta</p>
-            </div>
-            <div class="colore-card">
-                <img src="immagini/colori/tortora.jpg" alt="Tortora">
-                <p>Tortora</p>
-            </div>
+                <div class="colore-card">
+                    <img src="immagini/colori/bianco-sporco.jpg" alt="Bianco Sporco">
+                    <p>Bianco Sporco</p>
+                </div>
+                <div class="colore-card">
+                    <img src="immagini/colori/blu-navy.jpg" alt="Blu Navy">
+                    <p>Blu Navy</p>
+                </div>
+                <div class="colore-card">
+                    <img src="immagini/colori/blu-petrolio.scuro.jpg" alt="Blu Petrolio Scuro">
+                    <p>Blu Petrolio Scuro</p>
+                </div>
+                <div class="colore-card">
+                    <img src="immagini/colori/giallo-senape.jpg" alt="Giallo Senape">
+                    <p>Giallo Senape</p>
+                </div>
+                <div class="colore-card">
+                    <img src="immagini/colori/grigio-chiaro.jpg" alt="Grigio Chiaro">
+                    <p>Grigio Chiaro</p>
+                </div>
 
-            <div class="colore-card">
-                <img src="immagini/colori/varde-ottanio.jpg" alt="Verde Ottanio">
-                <p>Verde Ottanio</p>
-            </div>
-            <div class="colore-card">
-                <img src="immagini/colori/verde-eucalipto.jpg" alt="Verde Eucalipto">
-                <p>Verde Eucalipto</p>
-            </div>
-            <div class="colore-card">
-                <img src="immagini/colori/verde-salvia.jpg" alt="Verde Salvia">
-                <p>Verde Salvia</p>
-            </div>
-            <div class="colore-card">
-                <img src="immagini/colori/verde.bosco.jpg" alt="verde Bosco">
-                <p>Verde Bosco</p>
-            </div>
-            <div class="colore-card">
-                <img src="immagini/colori/écru.jpg" alt="écru">
-                <p>Écru</p>
+                <div class="colore-card">
+                    <img src="immagini/colori/grigio-medio.jpg" alt="Grigio Medio">
+                    <p>Grigio Medio</p>
+                </div>
+                <div class="colore-card">
+                    <img src="immagini/colori/grigio-perla.jpg" alt="Grigio Perla">
+                    <p>Grigio Perla</p>
+                </div>
+                <div class="colore-card">
+                    <img src="immagini/colori/marrone-caramello.jpg" alt="Marrone Caramello">
+                    <p>Marrone Caramello</p>
+                </div>
+                <div class="colore-card">
+                    <img src="immagini/colori/nero.jpg" alt="Nero">
+                    <p>Nero</p>
+                </div>
+                <div class="colore-card">
+                    <img src="immagini/colori/rosa-antico.jpg" alt="Rosa Antico">
+                    <p>Rosa Antico</p>
+                </div>
+
+                <div class="colore-card">
+                    <img src="immagini/colori/rosa-cipria.jpg" alt="Rosa Cipria">
+                    <p>Rosa Cipria</p>
+                </div>
+                <div class="colore-card">
+                    <img src="immagini/colori/rosa-confetto.jpg" alt="Rosa Confetto">
+                    <p>Rosa Confetto</p>
+                </div>
+                <div class="colore-card">
+                    <img src="immagini/colori/rosa-malva.jpg" alt="Rosa Malva">
+                    <p>Rosa Malva</p>
+                </div>
+                <div class="colore-card">
+                    <img src="immagini/colori/terracotta.jpg" alt="Terracotta">
+                    <p>Terracotta</p>
+                </div>
+                <div class="colore-card">
+                    <img src="immagini/colori/tortora.jpg" alt="Tortora">
+                    <p>Tortora</p>
+                </div>
+
+                <div class="colore-card">
+                    <img src="immagini/colori/varde-ottanio.jpg" alt="Verde Ottanio">
+                    <p>Verde Ottanio</p>
+                </div>
+                <div class="colore-card">
+                    <img src="immagini/colori/verde-eucalipto.jpg" alt="Verde Eucalipto">
+                    <p>Verde Eucalipto</p>
+                </div>
+                <div class="colore-card">
+                    <img src="immagini/colori/verde-salvia.jpg" alt="Verde Salvia">
+                    <p>Verde Salvia</p>
+                </div>
+                <div class="colore-card">
+                    <img src="immagini/colori/verde.bosco.jpg" alt="Verde Bosco">
+                    <p>Verde Bosco</p>
+                </div>
+                <div class="colore-card">
+                    <img src="immagini/colori/écru.jpg" alt="Écru">
+                    <p>Écru</p>
+                </div>
             </div>
         </section>
+
+        <!-- STORIA DELLA RICERCA DEL MATERIALE -->
         <div class="contenitore-materiali">
-            <section class="cura-materiali">
-                <h2>Cura e sicurezza dei vostri prodotti Sogniintrecciati</h2>
-                <p>
-                    Per mantenere i vostri prodotti Sogniintrecciati sempre puliti e sicuri, consigliamo una semplice
-                    pulizia con acqua calda e sapone neutro. Questo metodo delicato assicura l'igiene senza
-                    compromettere
-                    l'integrità del materiale, garantendo la lunga durata dei nostri articoli.
-                </p>
-            </section>
-
             <section class="ricerca-materiali">
-                <h2>La ricerca del materiale perfetto: la notte che cambiò Sogniintrecciati</h2>
-                <p>
-                    All'inizio del mio lavoro, trovare la corda giusta sembrava una missione impossibile. Ricordo ancora
-                    la
-                    notte in cui la scoprii: non dormii affatto, tanta era la gioia. Quella scoperta ha dato il via a
-                    Sogniintrecciati, con la promessa di offrire solo il meglio.
+                <h2>La ricerca del materiale perfetto: la notte che cambiò Sogni Intrecciati</h2>
+                <p>All'inizio del mio lavoro, trovare la corda giusta sembrava una missione impossibile. Ricordo ancora
+                    la notte in cui la scoprii: non dormii affatto, tanta era la gioia. Quella scoperta ha dato il via a
+                    Sogni Intrecciati, con la promessa di offrire solo il meglio.
                 </p>
+
             </section>
-        </div>
-
-
-    </main>
+            </div>
 
 
 
-    <footer class="footer">
-        <div class="legali">
-            <a href="privacy-policy.html">Privacy</a>
-            <a href="cookie-policy.html">Cookie</a>
-            <a href="termini-condizioni.html">Termini e Condizioni</a>
-        </div>
-        <div class="registro">
-            <p>© 2026 Sogniintrecciati</p>
-        </div>
-    </footer>
 
-    <!-- PULSANTE CARRELLO FLOTTANTE -->
-    <a href="carrello.html" class="carrello-flottante" aria-label="Vai al carrello">
-        🛒
-        <span class="carrello-flottante-badge">0</span>
-    </a>
+                <footer class="footer">
+                    <div class="legali">
+                        <a href="privacy-police.html">Privacy</a>
+                        <a href="cookie-police.html">Cookie</a>
+                        <a href="termini-condizioni.html">Termini e Condizioni</a>
+                    </div>
+                    <div class="registro">
+                        <p>© 2026 Sogniintrecciati</p>
+                    </div>
+                </footer>
 
-</body>
-
-</html>
+                <!-- Icona carrello fluttante -->
+                <a href="carrello.html#carrello" class="carrello-flottante" aria-label="Vai al carrello">
+                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                        stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <circle cx="9" cy="21" r="1"></circle>
+                        <circle cx="20" cy="21" r="1"></circle>
+                        <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+                    </svg>
+                    <span class="carrello-flottante-badge">0</span>
+                </a>
