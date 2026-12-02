@@ -6,18 +6,21 @@
   --colore-terracotta: #A46B66;
   --colore-cream: #EDE5DD;
   --colore-bianco: #ffffff;
-  --font-principale: 'Photoshoot', system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --font-principale: 'Photoshoot', cursive, sans-serif;
+  --font-testo: 'Plus Jakarta Sans', system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
 }
 
 @font-face {
   font-family: 'Photoshoot';
-  src: url('font/Photoshoot.woff2') format('woff2');
+  src: url('../css/Font/Photoshoot.woff2') format('woff2');
   font-weight: normal;
   font-style: normal;
   font-display: swap;
 }
 
-* {
+*,
+*::before,
+*::after {
   box-sizing: border-box;
   margin: 0;
   padding: 0;
@@ -28,17 +31,27 @@ html {
 }
 
 body {
-  background-color: #EDE5DD;
+  background-color: var(--colore-cream);
   background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120' viewBox='0 0 120 120'%3E%3Ccircle cx='18' cy='24' r='1.1' fill='%234A433E' opacity='0.65'/%3E%3Ccircle cx='75' cy='15' r='0.8' fill='%23C4B9AE' opacity='0.8'/%3E%3Ccircle cx='105' cy='48' r='1.3' fill='%234A433E' opacity='0.5'/%3E%3Ccircle cx='42' cy='68' r='0.9' fill='%23C4B9AE' opacity='0.9'/%3E%3Ccircle cx='88' cy='92' r='1.2' fill='%234A433E' opacity='0.6'/%3E%3Ccircle cx='15' cy='98' r='0.7' fill='%234A433E' opacity='0.5'/%3E%3Ccircle cx='62' cy='45' r='0.8' fill='%234A433E' opacity='0.4'/%3E%3Ccircle cx='32' cy='112' r='1' fill='%23C4B9AE' opacity='0.75'/%3E%3Ccircle cx='112' cy='105' r='0.8' fill='%23C4B9AE' opacity='0.85'/%3E%3C/svg%3E");
   background-repeat: repeat;
   color: #38312C;
-  margin: 0;
-  padding: 0;
+  font-family: var(--font-testo);
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
   overflow-x: hidden;
-  font-family: "Photoshoot", sans-serif;
   min-height: 100vh;
   display: flex;
   flex-direction: column;
+}
+
+h1,
+h2,
+.titolo-photoshoot,
+header,
+header * {
+  font-family: var(--font-principale);
+  font-weight: normal;
+  line-height: 1.2;
 }
 
 img {
@@ -49,7 +62,6 @@ img {
 
 main {
   flex: 1;
-  /* Spinge il footer sempre in fondo anche nelle pagine corte */
   width: 100%;
   max-width: 1100px;
   margin: 0 auto;
@@ -174,7 +186,7 @@ footer,
   border-radius: 999px;
   background-color: var(--colore-terracotta);
   color: var(--colore-cream);
-  font-family: system-ui, -apple-system, sans-serif;
+  font-family: var(--font-testo);
   font-size: 0.75rem;
   font-weight: 700;
   display: inline-flex;

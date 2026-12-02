@@ -4,8 +4,12 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="css/style-chi-sono.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="css/style-base.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/style-chi-sono.css">
     <title>Chi Sono - Sogniintrecciati</title>
 </head>
 
@@ -13,13 +17,14 @@
     <header class="bottoni">
         <nav class="banner-sopra" aria-label="Navigazione principale">
             <a href="index.html">Home</a>
-            <a href="chi-sono.html">Chi Sono</a>
+            <a href="chi-sono.html" aria-current="page">Chi Sono</a>
             <a href="materiali.html">Materiali</a>
+            <!-- Verifica se usi "prodotti.html" o "Prodotti/Cestino.html" -->
             <a href="prodotti.html">Prodotti</a>
         </nav>
         <nav class="banner-sotto" aria-label="Navigazione secondaria">
             <a href="accessori.html">Accessori</a>
-            <a href="buoni-regalo.html">Buoni regalo</a>
+            <a href="buono-regalo.html">Buoni regalo</a>
             <a href="contatti.html">Contatti/Social</a>
             <a href="carrello.html">Carrello</a>
         </nav>
@@ -57,6 +62,7 @@
                     lo regala.</p>
             </div>
 
+            <!-- Verifica sul disco se il file si chiama "bimbo nanne.png" o "bimbo-nanne.png" -->
             <img src="immagini/bimbo nanne.png" alt="Bimbo che dorme nel cestino">
         </section>
 
@@ -71,7 +77,7 @@
         </section>
     </main>
 
- <footer class="footer">
+    <footer class="footer">
         <div class="legali">
             <a href="privacy-police.html">Privacy</a>
             <a href="cookie-police.html">Cookie</a>
@@ -81,6 +87,17 @@
             <p>© 2026 Sogniintrecciati</p>
         </div>
     </footer>
+
+    <!-- Icona carrello fluttante -->
+    <a href="carrello.html#carrello" class="carrello-flottante" aria-label="Vai al carrello">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="9" cy="21" r="1"></circle>
+            <circle cx="20" cy="21" r="1"></circle>
+            <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+        </svg>
+        <span class="carrello-flottante-badge">0</span>
+    </a>
 
 </body>
 

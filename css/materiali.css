@@ -1,4 +1,17 @@
 @import url('style-base.css');
+/* 2. Font Plus Jakarta Sans per tutto il corpo del sito */
+body {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* 3. Mantieni Photoshoot solo per i titoli */
+h1, h2, .titolo-photoshoot {
+  font-family: 'Photoshoot', cursive;
+  font-weight: normal;
+  line-height: 1.2;
+}
 
 /* =========================================
    INTRO MATERIALI (TITOLO + DESCRIZIONE)

@@ -1,8 +1,18 @@
 @font-face {
   font-family: 'Photoshoot';
-  src: url('Font/Photoshoot.woff2') format('woff2');
+  src: url('../css/Font/Photoshoot.woff2') format('woff2');
   font-style: normal;
   font-display: swap;
+}
+.bottoni a,
+.brand-link {
+  font-family: var(--font-principale);
+}
+header,
+header *,
+.bottoni,
+.bottoni a {
+  font-family: var(--font-principale);
 }
 
 *,

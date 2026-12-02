@@ -1,0 +1,235 @@
+/* Reset di base */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+/* 1. Caricamento del font Photoshoot da css/font/ */
+@font-face {
+  font-family: 'Photoshoot';
+  src: url('font/Photoshoot.woff') format('woff');
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* 2. Font Plus Jakarta Sans per tutto il corpo del sito */
+body {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* 3. Mantieni Photoshoot solo per i titoli */
+h1, h2, .titolo-photoshoot {
+  font-family: 'Photoshoot', cursive;
+  font-weight: normal;
+  line-height: 1.2;
+}
+
+
+body {
+    background-color: #EFEAE1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+    /* Inserisci qui il tuo font */
+    font-family: sans-serif;
+    color: #6A4B3B;
+}
+
+/* Contenitore principale */
+.voucher-card {
+    background-color: #F8F4ED;
+    width: 100%;
+    max-width: 720px;
+    border-radius: 14px;
+    border: 1px solid #DFD3C3;
+    box-shadow: 0 10px 30px rgba(106, 75, 59, 0.12);
+    overflow: hidden;
+}
+
+/* Immagine del buono */
+.voucher-image {
+    width: 100%;
+    border-bottom: 1px solid #DFD3C3;
+}
+
+.voucher-image img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+/* Sezioni affiancate sotto l'immagine */
+.voucher-details {
+    padding: 28px 35px;
+    display: flex;
+    flex-direction: row;
+    align-items: stretch;
+    gap: 24px;
+    background-color: #F8F4ED;
+}
+
+.section label,
+.delivery-form label {
+    display: block;
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    color: #8C6D5E;
+    margin-bottom: 8px;
+}
+
+/* Colonna sinistra: Dedica */
+.dedication-section {
+    flex: 2;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Colonna destra: Importo */
+.amount-section {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Riquadri modificabili */
+.editable-box {
+    flex: 1;
+    width: 100%;
+    padding: 14px 16px;
+    border: 1px dashed #C7B5A1;
+    border-radius: 8px;
+    background-color: #FDFBF7;
+    color: #5C4033;
+    font-size: 1.15rem;
+    line-height: 1.5;
+    min-height: 90px;
+    outline: none;
+    transition: border-color 0.2s, background-color 0.2s;
+}
+
+.editable-box:focus {
+    border-color: #6A4B3B;
+    border-style: solid;
+    background-color: #FFFFFF;
+}
+
+/* Testo segnaposto */
+.editable-box:empty::before {
+    content: attr(data-placeholder);
+    color: #B5A292;
+    pointer-events: none;
+}
+
+/* Stile specifico riquadro Importo */
+.amount-box {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.8rem;
+    font-weight: bold;
+    text-align: center;
+    color: #6A4B3B;
+}
+
+/* Sezione invio Email */
+.voucher-delivery {
+    padding: 22px 35px 28px;
+    background-color: #F1EAE0;
+    border-top: 1px solid #DFD3C3;
+}
+
+.input-group {
+    display: flex;
+    gap: 12px;
+}
+
+.input-group input[type="email"] {
+    flex: 1;
+    padding: 12px 16px;
+    border: 1px solid #C7B5A1;
+    border-radius: 8px;
+    background-color: #FDFBF7;
+    color: #5C4033;
+    font-family: inherit;
+    font-size: 1rem;
+    outline: none;
+    transition: border-color 0.2s;
+}
+
+.input-group input[type="email"]::placeholder {
+    color: #B5A292;
+}
+
+.input-group input[type="email"]:focus {
+    border-color: #6A4B3B;
+    background-color: #FFFFFF;
+}
+
+.send-btn {
+    padding: 12px 24px;
+    background-color: #6A4B3B;
+    color: #FDFBF7;
+    border: none;
+    border-radius: 8px;
+    font-family: inherit;
+    font-size: 0.95rem;
+    font-weight: bold;
+    letter-spacing: 0.5px;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.send-btn:hover {
+    background-color: #53392C;
+
+    
+}
+
+/* Adattamento automatico su schermi piccoli (smartphone) */
+@media (max-width: 550px) {
+    .voucher-details {
+        flex-direction: column;
+        padding: 22px;
+    }
+    .voucher-delivery {
+        padding: 20px 22px 24px;
+    }
+    .input-group {
+        flex-direction: column;
+    }
+    .amount-box {
+        min-height: 60px;
+    }
+}
+
+/* Stampa / Salvataggio in PDF */
+@media print {
+    body {
+        background-color: #FFFFFF;
+        padding: 0;
+    }
+    .voucher-card {
+        box-shadow: none;
+        border: 1px solid #DFD3C3;
+    }
+    .editable-box {
+        border: none;
+        background-color: transparent;
+        padding: 4px 0;
+    }
+    .amount-box {
+        border-left: 1px solid #DFD3C3;
+        padding-left: 20px;
+    }
+    /* Nasconde il modulo email in fase di stampa/PDF */
+    .voucher-delivery {
+        display: none;
+    }
+}
