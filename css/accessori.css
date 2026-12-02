@@ -76,9 +76,11 @@ button {
     gap: 6px;
     font-family: inherit;
     cursor: pointer;
-    background-color: #F6F1EC; /* Avorio caldo in tinta con lo sfondo */
+    background-color: #F6F1EC;
+    /* Avorio caldo in tinta con lo sfondo */
     color: #38312C;
-    border: 1.5px solid #A46B66; /* Bordo terracotta del brand */
+    border: 1.5px solid #A46B66;
+    /* Bordo terracotta del brand */
     border-radius: 20px;
     min-height: 42px;
     padding: 8px 16px;
@@ -89,7 +91,8 @@ button {
 }
 
 button:hover {
-    background-color: #A46B66; /* Si colora di terracotta al passaggio del mouse */
+    background-color: #A46B66;
+    /* Si colora di terracotta al passaggio del mouse */
     color: #EDE5DD;
     transform: translateY(-2px);
     box-shadow: 0 4px 10px rgba(164, 107, 102, 0.28);
@@ -114,7 +117,9 @@ img,
 .palestrina,
 .giostrina,
 .catenella,
-.fiocco {
+.fiocco,
+.specchio,
+.arcobaleno {
     display: flex;
     flex-direction: row;
     align-items: center;
@@ -183,6 +188,16 @@ ol li:last-child {
     font-weight: bold;
 }
 
+.specchio {
+    display: flex;
+    flex-direction: row-reverse;
+    align-items: center;
+    justify-content: center;
+    padding: 40px 5%;
+    gap: 20px;
+}
+
+
 /* ==========================================================================
    FOOTER E RESPONSIVE
    ========================================================================== */
@@ -197,6 +212,7 @@ ol li:last-child {
 }
 
 @media (max-width: 768px) {
+
     .palestrina,
     .giostrina,
     .catenella,
@@ -225,11 +241,15 @@ ol li:last-child {
     z-index: 999;
     width: 58px;
     height: 58px;
-    margin: 0; /* Annulla il margin-inline: 10px dei link normali */
+    margin: 0;
+    /* Annulla il margin-inline: 10px dei link normali */
     border-radius: 50%;
-    background-color: #363535; /* Antracite */
-    color: #EDE5DD;            /* Crema */
-    border: 2px solid #A46B66; /* Terracotta */
+    background-color: #363535;
+    /* Antracite */
+    color: #EDE5DD;
+    /* Crema */
+    border: 2px solid #A46B66;
+    /* Terracotta */
     display: inline-flex;
     align-items: center;
     justify-content: center;
@@ -239,9 +259,11 @@ ol li:last-child {
 }
 
 .carrello-flottante:hover {
-    background-color: #A46B66; /* Terracotta */
+    background-color: #A46B66;
+    /* Terracotta */
     color: #EDE5DD;
-    opacity: 1; /* Mantiene il pulsante ben visibile */
+    opacity: 1;
+    /* Mantiene il pulsante ben visibile */
     transform: translateY(-3px);
 }
 
@@ -255,7 +277,8 @@ ol li:last-child {
     border-radius: 999px;
     background-color: #A46B66;
     color: #EDE5DD;
-    font-family: system-ui, -apple-system, sans-serif; /* Numeri sempre leggibili */
+    font-family: system-ui, -apple-system, sans-serif;
+    /* Numeri sempre leggibili */
     font-size: 13px;
     font-weight: 700;
     display: inline-flex;

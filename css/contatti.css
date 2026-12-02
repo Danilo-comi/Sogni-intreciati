@@ -141,15 +141,6 @@ h1 {
   border-radius: 12px;
 }
 
-.footer {
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  align-items: center;
-  gap: 16px;
-  padding: 30px 20px;
-  margin-top: 40px;
-}
 
 @media (max-width: 560px) {
   .contatti-social {
