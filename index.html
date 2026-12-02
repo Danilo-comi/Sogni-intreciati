@@ -7,7 +7,8 @@
     <title>Sogni Intrecciati</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
     <link rel="stylesheet" href="css/style-base.css">
     <link rel="stylesheet" href="css/style.css">
 </head>
@@ -44,6 +45,7 @@
             <a href="chi-sono.html">Chi Sono</a>
             <a href="materiali.html">Materiali</a>
             <a href="Prodotti/Cestino.html">Prodotti</a>
+            <a href="novità.html">Novità</a>
         </nav>
         <nav class="banner-sotto" aria-label="Navigazione secondaria">
             <a href="accessori.html">Accessori</a>
@@ -60,69 +62,44 @@
         <div class="testo-sovrapposto">
             <h1>SogniIntrecciati</h1>
 
-            <div class="testi-basso">
-                <p>PRODOTTI PER BEBÉ, E NON SOLO.</p>
-                <p>Benvenuti nel mio mondo: dove l'amore incontra la vita. Tutti i miei prodotti sono realizzati a mano
-                    con prodotti certificati.</p>
-            </div>
+
         </div>
     </div>
+    <section class="intro">
+        <div class="testi-basso">
+            <p>PRODOTTI PER BEBÉ, E NON SOLO.</p>
+            <p>Benvenuti nel mio mondo: dove l'amore incontra la vita. Tutti i miei prodotti sono realizzati a mano
+                con prodotti certificati.</p>
+        </div>
+    </section>
 
-    <section class="griglia-prodotti">
-        <!-- COLONNA 1 -->
-        <article class="scheda-prodotto">
+
+    <section class="griglia-prodotti" aria-label="Galleria e recensioni">
+        <!-- COLONNA 1 (sfalsata verso il basso su desktop) -->
+        <article class="scheda-prodotto scheda-sfalsata-basso">
             <img src="immagini/culla.jpg" alt="Culla Classica 70x35cm" class="foto-card">
-            <a href="Prodotti/Culla.html" class="btn-categoria">Culle uncinetto</a>
-
-            <h2 class="titolo-card"><a href="Prodotti/Culla.html">Culla Classica 70x35cm</a></h2>
-            <p class="prezzo-card"><strong>200,00 €</strong> <span>Spedizione gratuita</span></p>
-
-            <img src="immagini/cesta-grigio.webp" alt="Dettaglio Culla 70x35cm" class="foto-card">
-
-            <ul class="lista-dettagli">
-                <li>Base in legno naturale di pioppo di Categoria A.</li>
-                <li>Corda in cotone riciclata e certificata Oeko-Tex Standard 100 di classe 1.</li>
-                <li>Realizzabile con o senza manici.</li>
-                <li>Compresa di materasso in gommapiuma sfoderato, lavabile, anallergico e prodotto in Italia.</li>
-                <li>Targhetta in legno con incisione nome in omaggio.</li>
-                <li>Realizzabile in più colori (massimo 3) nell'ordine che si preferisce.</li>
-            </ul>
-
-            <div class="card-azioni">
-                <a href="Prodotti/Culla.html" class="btn-dettagli">Guarda i dettagli &rsaquo;</a>
-            </div>
+            <blockquote class="recensione-card">
+                <p>"Culla curatissima in ogni dettaglio, corda morbidissima e finiture impeccabili."</p>
+                <footer>— Giulia R.</footer>
+            </blockquote>
         </article>
 
-        <!-- COLONNA 2 -->
+        <!-- COLONNA 2 (in alto) -->
         <article class="scheda-prodotto">
-            <h2 class="titolo-card"><a href="Prodotti/Cestino.html">Cestino</a></h2>
-            <p class="prezzo-card"><strong>38,00 €</strong></p>
-
-            <img src="immagini/cestino.jpg" alt="Cestino" class="foto-card">
-
-            <ul class="lista-dettagli">
-                <li>Base in legno naturale di pioppo di Categoria A.</li>
-                <li>Corda in cotone riciclata e certificata Oeko-Tex Standard 100 di classe 1.</li>
-                <li>Realizzabile con o senza manici.</li>
-                <li>Compresa di materasso in gommapiuma sfoderato, lavabile, anallergico e prodotto in Italia.</li>
-                <li>Targhetta in legno con incisione nome in omaggio.</li>
-                <li>Realizzabile in più colori, nell'ordine che si preferisce.</li>
-                <li>Possibilità di aggiungere nappina</li>
-                <li>Nome in rilievo</li>
-                <li>Spedizione in OMAGGIO</li>
-                <li>SUPPORTO A DONDOLO VENDIBILE A PARTE</li>
-            </ul>
-
-            <div class="card-azioni">
-                <a href="Prodotti/Cestino.html" class="btn-dettagli">Guarda i dettagli &rsaquo;</a>
-            </div>
+            <img src="immagini/cestino.jpg" alt="Cestino all'uncinetto" class="foto-card">
+            <blockquote class="recensione-card">
+                <p>"Pratico, solido e bellissimo in cameretta: la targhetta con il nome ha fatto la differenza."</p>
+                <footer>— Martina L.</footer>
+            </blockquote>
         </article>
 
-        <!-- COLONNA 3 -->
-        <article class="scheda-prodotto">
+        <!-- COLONNA 3 (sfalsata verso il basso su desktop) -->
+        <article class="scheda-prodotto scheda-sfalsata-basso">
             <img src="immagini/fiocco-nuvola.webp" alt="Accessori per neonati" class="foto-card">
-            <a href="accessori.html" class="btn-categoria">Accessori per neonati</a>
-            <img src="immagini/contenitore-portaciuccio-silicone.webp" alt="Accessori per neonati" class="foto-card">
+            <blockquote class="recensione-card">
+                <p>"Materiali certificati e una cura artigianale che si nota subito appena apri il pacco."</p>
+                <footer>— Elena B.</footer>
+            </blockquote>
         </article>
     </section>
 
