@@ -221,28 +221,38 @@
   justify-content: flex-end;
 }
 
-/* Adattamento automatico su schermi piccoli (smartphone) */
-@media (max-width: 550px) {
+/* Adattamento automatico su tablet e smartphone */
+@media (max-width: 768px) {
+  .voucher-card {
+    width: 100%;
+    margin: 12px auto;
+  }
+
   .voucher-details {
     flex-direction: column;
-    padding: 22px;
+    padding: 20px 18px;
+    gap: 18px;
   }
 
   .voucher-delivery {
-    padding: 20px 22px 24px;
+    padding: 18px;
   }
 
   .input-group,
   .field-row {
     flex-direction: column;
+    gap: 12px;
+  }
+
+  .input-group input[type="email"],
+  .paper-fields input[type="text"],
+  .send-btn,
+  .paper-submit-row .send-btn {
+    width: 100%;
   }
 
   .amount-box {
     min-height: 60px;
-  }
-
-  .paper-submit-row .send-btn {
-    width: 100%;
   }
 }
 
