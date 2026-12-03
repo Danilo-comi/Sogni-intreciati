@@ -1,4 +1,5 @@
 @import url('style');
+
 /* =========================================
    PAGINA CARRELLO (BOX CENTRATA E TOTALE)
    ========================================= */
@@ -63,7 +64,8 @@ main {
   display: flex;
   flex-direction: column;
   gap: 12px;
-  flex: 1; /* Occupa lo spazio centrale così il totale resta sempre in fondo */
+  flex: 1;
+  /* Occupa lo spazio centrale così il totale resta sempre in fondo */
 }
 
 .carrello-lista li {
@@ -87,7 +89,8 @@ main {
 }
 
 .carrello-footer {
-  margin-top: auto; /* Ancora sempre il totale in fondo alla scatola */
+  margin-top: auto;
+  /* Ancora sempre il totale in fondo alla scatola */
   padding-top: 16px;
   border-top: 1px solid rgba(164, 107, 102, 0.35);
 }
@@ -121,8 +124,10 @@ main {
 .bottoni {
   display: flex !important;
   flex-direction: row !important;
-  flex-wrap: wrap !important; /* Permette al titolo di scendere alla riga successiva */
-  justify-content: space-between !important; /* Spinge il 1° blocco a sinistra e il 2° a destra */
+  flex-wrap: wrap !important;
+  /* Permette al titolo di scendere alla riga successiva */
+  justify-content: space-between !important;
+  /* Spinge il 1° blocco a sinistra e il 2° a destra */
   align-items: center !important;
   width: 100% !important;
   max-width: 100% !important;
@@ -160,7 +165,8 @@ main {
 /* Titolo centrato sotto ai due gruppi di link */
 .titolo-header {
   order: 3 !important;
-  flex: 0 0 100% !important; /* Occupa tutta la riga sotto, forzando l'andata a capo */
+  flex: 0 0 100% !important;
+  /* Occupa tutta la riga sotto, forzando l'andata a capo */
   width: 100% !important;
   max-width: 100% !important;
   box-sizing: border-box !important;
@@ -194,5 +200,44 @@ main {
   .titolo-header {
     margin-top: 10px !important;
     font-size: clamp(28px, 8vw, 38px) !important;
+  }
+}
+
+/* =========================================
+   RIQUADRO INFORMATIVO SPEDIZIONE (SOTTO AL CARRELLO)
+   ========================================= */
+.spedizione-box {
+  background-color: #F6F1EC;
+  color: var(--colore-antracite);
+  border: 1.5px solid rgba(164, 107, 102, 0.55);
+  border-left: 4px solid var(--colore-terracotta);
+  border-radius: 12px;
+  padding: 18px 24px;
+  width: min(92%, 600px);
+  margin: 0 auto 40px auto;
+  box-shadow: 0 4px 12px rgba(54, 53, 53, 0.05);
+}
+
+.spedizione-box p {
+  font-family: var(--font-testo);
+  font-size: 0.95rem;
+  line-height: 1.6;
+  margin: 0;
+  color: var(--colore-antracite);
+}
+
+.spedizione-box strong {
+  color: var(--colore-terracotta);
+  font-weight: 700;
+}
+
+@media (max-width: 768px) {
+  .spedizione-box {
+    padding: 16px 18px;
+    margin-bottom: 28px;
+  }
+
+  .spedizione-box p {
+    font-size: 0.9rem;
   }
 }
