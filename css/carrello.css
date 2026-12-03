@@ -121,7 +121,7 @@ main {
    ========================================= */
 .banner-sopra,
 .banner-sotto {
-  flex: 1; /* Fa occupare lo stesso spazio a sinistra e a destra */
+  flex: 1; /* Fa occupare lo stesso spazio a sinistra e a destra su PC */
 }
 
 .banner-sopra {
@@ -142,23 +142,43 @@ main {
   flex-shrink: 0; /* Impedisce al titolo di andare a capo su PC */
 }
 
-@media (max-width: 768px) {
+/* =========================================
+   OTTIMIZZAZIONE TABLET E SMARTPHONE (<= 992px)
+   ========================================= */
+@media (max-width: 992px) {
   .bottoni {
-    flex-wrap: wrap; /* Permette al titolo di posizionarsi ordinatamente su telefono */
+    display: flex;
+    flex-wrap: wrap;x
+    justify-content: center;
+  }
+
+  .banner-sopra,
+  .banner-sotto {
+    order: 1; /* Mantiene entrambi i menu in alto */
+    flex: 1 1 100%;
+    justify-content: center;
   }
 
   .titolo-header {
-    order: 1;        /* Su smartphone mette il titolo centrato sopra gli 8 link */
+    order: 2; /* Sposta il titolo SOTTO i menu/banner */
     width: 100%;
-    margin-bottom: 10px;
-    font-size: 28px;
+    text-align: center;
+    margin-top: 14px;
+    margin-bottom: 6px;
+    padding-inline: 12px;
+    font-size: clamp(28px, 6vw, 38px);
   }
 }
-
 
 @media (max-width: 768px) {
   .carrello-box {
     min-height: 300px;
     padding: 20px;
+    margin: 24px auto;
+  }
+
+  .carrello-lista li {
+    flex-wrap: wrap;
+    font-size: 0.95rem;
   }
 }
