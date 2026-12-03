@@ -13,7 +13,7 @@
 @font-face {
   font-family: 'Photoshoot';
   src: url('Font/Photoshoot.woff2') format('woff2'),
-       url('font/Photoshoot.woff2') format('woff2');
+    url('font/Photoshoot.woff2') format('woff2');
   font-weight: normal;
   font-style: normal;
   font-display: swap;
@@ -145,7 +145,7 @@ main {
   position: relative;
 }
 
-.mio-banner > * {
+.mio-banner>* {
   grid-column: 1;
   grid-row: 1;
   min-width: 0;
@@ -311,6 +311,7 @@ main {
   0% {
     transform: translate3d(0, 0, 0);
   }
+
   100% {
     transform: translate3d(-50%, 0, 0);
   }
@@ -470,146 +471,165 @@ main {
    7. PULSANTI FLOTTANTI (WHATSAPP + CARRELLO IN BASSO A DESTRA)
 ========================================================================== */
 a.whatsapp-flottante {
-position: fixed !important;
-right: 20px !important;
-bottom: 92px !important;
-left: auto !important;
-top: auto !important;
-z-index: 9998 !important;
-width: 58px !important;
-height: 58px !important;
-padding: 0 !important;
-margin: 0 !important;
-border-radius: 50% !important;
-background-color: #25D366 !important;
-color: #FFFFFF !important;
-border: 2px solid #FFFFFF !important;
-display: flex !important;
-align-items: center !important;
-justify-content: center !important;
-text-decoration: none !important;
-box-shadow: 0 8px 20px rgba(37, 211, 102, 0.32) !important;
-transition: transform 0.2s ease, background-color 0.2s ease;
+  position: fixed !important;
+  right: 20px !important;
+  bottom: 92px !important;
+  left: auto !important;
+  top: auto !important;
+  z-index: 9998 !important;
+  width: 58px !important;
+  height: 58px !important;
+  padding: 0 !important;
+  margin: 0 !important;
+  border-radius: 50% !important;
+  background-color: #25D366 !important;
+  color: #FFFFFF !important;
+  border: 2px solid #FFFFFF !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  text-decoration: none !important;
+  box-shadow: 0 8px 20px rgba(37, 211, 102, 0.32) !important;
+  transition: transform 0.2s ease, background-color 0.2s ease;
 }
+
 a.whatsapp-flottante svg {
-width: 28px !important;
-height: 28px !important;
-fill: #FFFFFF !important;
-stroke: none !important;
-display: block !important;
-flex-shrink: 0 !important;
+  width: 28px !important;
+  height: 28px !important;
+  fill: #FFFFFF !important;
+  stroke: none !important;
+  display: block !important;
+  flex-shrink: 0 !important;
 }
+
 a.whatsapp-flottante:hover {
-background-color: #1EBE5D !important;
-transform: translateY(-3px);
+  background-color: #1EBE5D !important;
+  transform: translateY(-3px);
 }
+
 a.carrello-flottante {
-position: fixed !important;
-right: 20px !important;
-bottom: 20px !important;
-left: auto !important;
-top: auto !important;
-z-index: 9999 !important;
-width: 58px !important;
-height: 58px !important;
-padding: 0 !important;
-margin: 0 !important;
-border-radius: 50% !important;
-background-color: #363535 !important;
-color: #EDE5DD !important;
-border: 2px solid #A46B66 !important;
-display: flex !important;
-align-items: center !important;
-justify-content: center !important;
-text-decoration: none !important;
-box-shadow: 0 8px 20px rgba(54, 53, 53, 0.25) !important;
-transition: transform 0.2s ease, background-color 0.2s ease;
+  position: fixed !important;
+  right: 20px !important;
+  bottom: 20px !important;
+  left: auto !important;
+  top: auto !important;
+  z-index: 9999 !important;
+  width: 58px !important;
+  height: 58px !important;
+  padding: 0 !important;
+  margin: 0 !important;
+  border-radius: 50% !important;
+  background-color: #363535 !important;
+  color: #EDE5DD !important;
+  border: 2px solid #A46B66 !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  text-decoration: none !important;
+  box-shadow: 0 8px 20px rgba(54, 53, 53, 0.25) !important;
+  transition: transform 0.2s ease, background-color 0.2s ease;
 }
+
 a.carrello-flottante svg {
-width: 24px !important;
-height: 24px !important;
-stroke: #EDE5DD !important;
-fill: none !important;
-display: block !important;
-flex-shrink: 0 !important;
+  width: 24px !important;
+  height: 24px !important;
+  stroke: #EDE5DD !important;
+  fill: none !important;
+  display: block !important;
+  flex-shrink: 0 !important;
 }
+
 a.carrello-flottante:hover {
-background-color: #A46B66 !important;
-transform: translateY(-3px);
+  background-color: #A46B66 !important;
+  transform: translateY(-3px);
 }
+
 a.carrello-flottante .carrello-flottante-badge {
-position: absolute !important;
-top: -4px !important;
-right: -4px !important;
-min-width: 24px !important;
-height: 24px !important;
-padding: 0 6px !important;
-border-radius: 999px !important;
-background-color: #A46B66 !important;
-color: #EDE5DD !important;
-font-family: system-ui, -apple-system, sans-serif !important;
-font-size: 13px !important;
-font-weight: 700 !important;
-display: flex !important;
-align-items: center !important;
-justify-content: center !important;
-border: 2px solid #EDE5DD !important;
-line-height: 1 !important;
+  position: absolute !important;
+  top: -4px !important;
+  right: -4px !important;
+  min-width: 24px !important;
+  height: 24px !important;
+  padding: 0 6px !important;
+  border-radius: 999px !important;
+  background-color: #A46B66 !important;
+  color: #EDE5DD !important;
+  font-family: system-ui, -apple-system, sans-serif !important;
+  font-size: 13px !important;
+  font-weight: 700 !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  border: 2px solid #EDE5DD !important;
+  line-height: 1 !important;
 }
+
 a.carrello-flottante:hover .carrello-flottante-badge {
-background-color: #363535 !important;
+  background-color: #363535 !important;
 }
+
 /* ==========================================================================
 8. ADATTAMENTO TABLET E SMARTPHONE
 ========================================================================== */
 @media (max-width: 960px) {
-.griglia-prodotti {
-grid-template-columns: repeat(2, 1fr);
-margin-top: 100px;
+  .griglia-prodotti {
+    grid-template-columns: repeat(2, 1fr);
+    margin-top: 100px;
+  }
+
+  .scheda-sfalsata-basso {
+    margin-top: 0;
+  }
 }
-.scheda-sfalsata-basso {
-margin-top: 0;
-}
-}
+
 @media (max-width: 768px) {
-.bottoni {
-flex-direction: row;
-flex-wrap: wrap;
-justify-content: space-between;
-align-items: flex-start;
-padding: 16px 12px;
-gap: 8px;
-}
-.banner-sopra,
-.banner-sotto {
-width: 48%;
-gap: 6px 8px;
-}
-.banner-sopra {
-justify-content: flex-start;
-}
-.banner-sotto {
-justify-content: flex-end;
-}
-.bottoni a,
-.brand-link {
-font-size: 15px;
-margin-inline: 4px;
-white-space: nowrap;
-}
-.titolo-header {
-font-size: clamp(28px, 8vw, 38px);
-margin-top: 10px;
-}
-main {
-padding: 20px 16px;
-}
-.footer-sogni {
-padding: 36px 20px 32px;
-}
-a.whatsapp-flottante {
-right: 16px !important;
-bottom: 80px !important;
-width: 52px !important;
-height: 52px !important;
+  .bottoni {
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: flex-start;
+    padding: 16px 12px;
+    gap: 8px;
+  }
+
+  .banner-sopra,
+  .banner-sotto {
+    width: 48%;
+    gap: 6px 8px;
+  }
+
+  .banner-sopra {
+    justify-content: flex-start;
+  }
+
+  .banner-sotto {
+    justify-content: flex-end;
+  }
+
+  .bottoni a,
+  .brand-link {
+    font-size: 15px;
+    margin-inline: 4px;
+    white-space: nowrap;
+  }
+
+  .titolo-header {
+    font-size: clamp(28px, 8vw, 38px);
+    margin-top: 10px;
+  }
+
+  main {
+    padding: 20px 16px;
+  }
+
+  .footer-sogni {
+    padding: 36px 20px 32px;
+  }
+
+  a.whatsapp-flottante {
+    right: 16px !important;
+    bottom: 80px !important;
+    width: 52px !important;
+    height: 52px !important;
+  }
 }

@@ -1,109 +1,36 @@
-@font-face {
-    font-family: 'Photoshoot';
-    src: url('Font/Photoshoot.woff2') format('woff2');
-    font-style: normal;
-    font-display: swap;
-}
-
-*,
-*::before,
-*::after {
-    box-sizing: border-box;
-}
-
-body {
-    background-color: #EDE5DD;
-    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120' viewBox='0 0 120 120'%3E%3Ccircle cx='18' cy='24' r='1.1' fill='%234A433E' opacity='0.65'/%3E%3Ccircle cx='75' cy='15' r='0.8' fill='%23C4B9AE' opacity='0.8'/%3E%3Ccircle cx='105' cy='48' r='1.3' fill='%234A433E' opacity='0.5'/%3E%3Ccircle cx='42' cy='68' r='0.9' fill='%23C4B9AE' opacity='0.9'/%3E%3Ccircle cx='88' cy='92' r='1.2' fill='%234A433E' opacity='0.6'/%3E%3Ccircle cx='15' cy='98' r='0.7' fill='%234A433E' opacity='0.5'/%3E%3Ccircle cx='62' cy='45' r='0.8' fill='%234A433E' opacity='0.4'/%3E%3Ccircle cx='32' cy='112' r='1' fill='%23C4B9AE' opacity='0.75'/%3E%3Ccircle cx='112' cy='105' r='0.8' fill='%23C4B9AE' opacity='0.85'/%3E%3C/svg%3E");
-    background-repeat: repeat;
-    color: #38312C;
-    margin: 0;
-    padding: 0;
-    overflow-x: hidden;
-    font-family: "Photoshoot", sans-serif;
-}
-
 /* ==========================================================================
-   LINK E MENU DI NAVIGAZIONE
+   PULSANTI CARRELLO E IMMAGINI PRODOTTO (ACCESSORI)
    ========================================================================== */
-a {
-    text-decoration: none;
-    border: none;
-    border-radius: 10px;
-    background-color: transparent;
-    color: #38312C;
-    font-size: clamp(18px, 2vw, 24px);
-    margin-inline: 10px;
-    font-family: "Photoshoot", sans-serif;
-    transition: opacity 0.2s ease;
-}
-
-a:hover {
-    opacity: 0.7;
-}
-
-.bottoni {
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: space-between;
-    align-items: center;
-    padding: 25px 20px;
-    gap: 15px;
-}
-
-.banner-sopra,
-.banner-sotto {
-    display: flex;
-    flex-wrap: wrap;
-    align-items: center;
-    gap: 5px;
-    margin: 0;
-}
-
-h1 {
-    text-align: center;
-    font-size: clamp(36px, 6vw, 50px);
-    padding: 30px 20px;
-    margin: 0;
-}
-
-/* ==========================================================================
-   PULSANTI CARRELLO E IMMAGINI PRODOTTO
-   ========================================================================== */
-button {
+.hero button {
     display: inline-flex;
     align-items: center;
     justify-content: center;
     gap: 6px;
-    font-family: inherit;
+    font-family: var(--font-testo);
     cursor: pointer;
     background-color: #F6F1EC;
-    /* Avorio caldo in tinta con lo sfondo */
     color: #38312C;
     border: 1.5px solid #A46B66;
-    /* Bordo terracotta del brand */
     border-radius: 20px;
-    min-height: 42px;
-    padding: 8px 16px;
-    font-size: 20px;
+    min-height: 40px;
+    padding: 6px 14px;
+    font-size: 18px;
     line-height: 1;
     box-shadow: 0 2px 6px rgba(56, 49, 44, 0.08);
     transition: transform 0.15s ease, background-color 0.2s ease, box-shadow 0.2s ease;
 }
 
-button:hover {
+.hero button:hover {
     background-color: #A46B66;
-    /* Si colora di terracotta al passaggio del mouse */
     color: #EDE5DD;
     transform: translateY(-2px);
     box-shadow: 0 4px 10px rgba(164, 107, 102, 0.28);
 }
 
-button:active {
+.hero button:active {
     transform: scale(0.97);
 }
 
-
-img,
 .foto-terzo {
     width: 33.3333%;
     aspect-ratio: 1 / 1;
@@ -118,7 +45,6 @@ img,
 .giostrina,
 .catenella,
 .fiocco,
-.specchio,
 .arcobaleno {
     display: flex;
     flex-direction: row;
@@ -129,7 +55,8 @@ img,
     gap: 40px;
 }
 
-.anellino {
+.anellino,
+.specchio {
     display: flex;
     flex-direction: row-reverse;
     align-items: center;
@@ -145,37 +72,46 @@ img,
     flex-direction: column;
     justify-content: center;
     align-items: stretch;
-    font-size: clamp(20px, 2.5vw, 30px);
+    font-family: var(--font-testo);
+    font-size: clamp(16px, 1.8vw, 19px);
     min-width: 0;
 }
 
 .testi h2 {
-    font-size: clamp(26px, 3.5vw, 38px);
+    font-family: var(--font-principale);
+    font-size: clamp(30px, 4vw, 42px);
     margin: 0 0 12px 0;
 }
 
 .testi p {
+    font-family: var(--font-testo);
     margin: 0 0 16px 0;
-    line-height: 1.4;
+    line-height: 1.55;
 }
 
-ol {
+.testi ol {
     list-style: none;
     padding-left: 0;
     margin: 0;
+    font-family: var(--font-testo);
 }
 
-ol li {
+.testi ol li {
     display: flex;
     flex-direction: row;
     align-items: center;
     justify-content: space-between;
     gap: 16px;
-    padding: 10px 0;
+    padding: 12px 0;
+    font-family: var(--font-testo);
     border-bottom: 1px solid rgba(56, 49, 44, 0.12);
 }
 
-ol li:last-child {
+.testi ol li p {
+    margin: 0;
+}
+
+.testi ol li:last-child {
     border-bottom: none;
 }
 
@@ -185,117 +121,34 @@ ol li:last-child {
     gap: 10px;
     white-space: nowrap;
     flex-shrink: 0;
-    font-weight: bold;
+    font-family: var(--font-testo);
+    font-weight: 700;
 }
-
-.specchio {
-    display: flex;
-    flex-direction: row-reverse;
-    align-items: center;
-    justify-content: center;
-    padding: 40px 5%;
-    gap: 20px;
-}
-
 
 /* ==========================================================================
-   FOOTER E RESPONSIVE
+   ADATTAMENTO TABLET E SMARTPHONE
    ========================================================================== */
-.footer {
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    align-items: center;
-    gap: 16px;
-    padding: 30px 20px;
-    margin-top: 40px;
-}
-
 @media (max-width: 768px) {
-
     .palestrina,
     .giostrina,
     .catenella,
     .anellino,
-    .fiocco {
+    .fiocco,
+    .specchio,
+    .arcobaleno {
         flex-direction: column;
         padding: 30px 20px;
         gap: 20px;
     }
 
-    img,
     .foto-terzo {
         width: 100%;
         max-width: 400px;
         margin: 0 auto;
     }
-}
 
-/* ==========================================================================
-   CARRELLO FLOTTANTE IN BASSO A DESTRA
-   ========================================================================== */
-.carrello-flottante {
-    position: fixed;
-    right: 20px;
-    bottom: 20px;
-    z-index: 999;
-    width: 58px;
-    height: 58px;
-    margin: 0;
-    /* Annulla il margin-inline: 10px dei link normali */
-    border-radius: 50%;
-    background-color: #363535;
-    /* Antracite */
-    color: #EDE5DD;
-    /* Crema */
-    border: 2px solid #A46B66;
-    /* Terracotta */
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    text-decoration: none;
-    box-shadow: 0 8px 20px rgba(54, 53, 53, 0.25);
-    transition: transform 0.2s ease, background-color 0.2s ease;
-}
-
-.carrello-flottante:hover {
-    background-color: #A46B66;
-    /* Terracotta */
-    color: #EDE5DD;
-    opacity: 1;
-    /* Mantiene il pulsante ben visibile */
-    transform: translateY(-3px);
-}
-
-.carrello-flottante-badge {
-    position: absolute;
-    top: -4px;
-    right: -4px;
-    min-width: 24px;
-    height: 24px;
-    padding: 0 6px;
-    border-radius: 999px;
-    background-color: #A46B66;
-    color: #EDE5DD;
-    font-family: system-ui, -apple-system, sans-serif;
-    /* Numeri sempre leggibili */
-    font-size: 13px;
-    font-weight: 700;
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    border: 2px solid #EDE5DD;
-}
-
-.carrello-flottante:hover .carrello-flottante-badge {
-    background-color: #363535;
-}
-
-@media (max-width: 768px) {
-    .carrello-flottante {
-        right: 16px;
-        bottom: 16px;
-        width: 52px;
-        height: 52px;
+    .testi ol li {
+        flex-wrap: wrap;
+        gap: 10px;
     }
 }

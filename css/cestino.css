@@ -1,9 +1,6 @@
 /* ==========================================================================
    1. FONT PERSONALIZZATO
    ========================================================================== */
-@import url('../css/style-base.css');
-
-
    @font-face {
   font-family: 'Photoshoot';
   src: url('Font/Photoshoot.woff2') format('woff2');
