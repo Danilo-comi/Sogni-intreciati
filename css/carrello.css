@@ -117,68 +117,83 @@ main {
 }
 
 /* =========================================
-   TITOLO CENTRATO NELL'HEADER (TRA GLI 8 LINK)
+   HEADER: 5 LINK A SINISTRA, 4 A DESTRA E TITOLO CENTRATO SOTTO
    ========================================= */
-.banner-sopra,
-.banner-sotto {
-  flex: 1; /* Fa occupare lo stesso spazio a sinistra e a destra su PC */
+.bottoni {
+  display: flex !important;
+  flex-direction: row !important;
+  flex-wrap: wrap !important; /* Permette al titolo di scendere alla riga successiva */
+  justify-content: space-between !important; /* Spinge il 1° blocco a sinistra e il 2° a destra */
+  align-items: center !important;
+  width: 100% !important;
+  max-width: 100% !important;
+  box-sizing: border-box !important;
+  padding: 16px 28px 8px 28px !important;
+  row-gap: 18px !important;
 }
 
+/* Primi 5 link a sinistra */
 .banner-sopra {
-  justify-content: flex-start;
+  order: 1 !important;
+  width: auto !important;
+  flex: 0 1 auto !important;
+  display: flex !important;
+  flex-wrap: wrap !important;
+  justify-content: flex-start !important;
+  align-items: center !important;
+  gap: 8px 18px !important;
+  margin: 0 !important;
 }
 
+/* Secondi 4 link a destra */
 .banner-sotto {
-  justify-content: flex-end;
+  order: 2 !important;
+  width: auto !important;
+  flex: 0 1 auto !important;
+  display: flex !important;
+  flex-wrap: wrap !important;
+  justify-content: flex-end !important;
+  align-items: center !important;
+  gap: 8px 18px !important;
+  margin: 0 !important;
 }
 
+/* Titolo centrato sotto ai due gruppi di link */
 .titolo-header {
-  font-size: clamp(28px, 4vw, 46px);
+  order: 3 !important;
+  flex: 0 0 100% !important; /* Occupa tutta la riga sotto, forzando l'andata a capo */
+  width: 100% !important;
+  max-width: 100% !important;
+  box-sizing: border-box !important;
+  text-align: center !important;
+  margin: 8px auto 8px auto !important;
+  padding-inline: 12px !important;
+  font-size: clamp(32px, 5.5vw, 52px) !important;
   color: var(--colore-antracite);
-  margin: 0;
-  padding-inline: 16px;
-  text-align: center;
-  line-height: 1;
-  flex-shrink: 0; /* Impedisce al titolo di andare a capo su PC */
+  line-height: 1.15 !important;
+  word-wrap: break-word !important;
 }
 
 /* =========================================
-   OTTIMIZZAZIONE TABLET E SMARTPHONE (<= 992px)
+   ADATTAMENTO TABLET E SMARTPHONE (<= 900px)
    ========================================= */
-@media (max-width: 992px) {
+@media (max-width: 900px) {
   .bottoni {
-    display: flex;
-    flex-wrap: wrap;x
-    justify-content: center;
+    flex-direction: column !important;
+    justify-content: center !important;
+    padding: 12px 12px 6px 12px !important;
+    row-gap: 8px !important;
   }
 
   .banner-sopra,
   .banner-sotto {
-    order: 1; /* Mantiene entrambi i menu in alto */
-    flex: 1 1 100%;
-    justify-content: center;
+    width: 100% !important;
+    justify-content: center !important;
+    gap: 6px 12px !important;
   }
 
   .titolo-header {
-    order: 2; /* Sposta il titolo SOTTO i menu/banner */
-    width: 100%;
-    text-align: center;
-    margin-top: 14px;
-    margin-bottom: 6px;
-    padding-inline: 12px;
-    font-size: clamp(28px, 6vw, 38px);
-  }
-}
-
-@media (max-width: 768px) {
-  .carrello-box {
-    min-height: 300px;
-    padding: 20px;
-    margin: 24px auto;
-  }
-
-  .carrello-lista li {
-    flex-wrap: wrap;
-    font-size: 0.95rem;
+    margin-top: 10px !important;
+    font-size: clamp(28px, 8vw, 38px) !important;
   }
 }
