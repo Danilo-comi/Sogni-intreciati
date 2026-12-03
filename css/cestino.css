@@ -1,7 +1,7 @@
 /* ==========================================================================
    1. FONT PERSONALIZZATO
    ========================================================================== */
-   @font-face {
+@font-face {
   font-family: 'Photoshoot';
   src: url('Font/Photoshoot.woff2') format('woff2');
   font-style: normal;
@@ -79,38 +79,40 @@ a:hover {
 /* ==========================================================================
    5. BANNER PRINCIPALE CON TITOLO SOPRA L'IMMAGINE
    ========================================================================== */
-.mio-banner {
+.banner-prodotto {
   display: flex;
   flex-direction: column;
   align-items: center;
   width: 100%;
   max-width: 700px;
-  margin: 20px auto 0 auto;
-  gap: 12px;
+  margin: 20px auto 32px auto;
+  padding-inline: 16px;
+  gap: 46px;
 }
 
-.mio-banner img {
+.banner-prodotto .titolo {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 6px;
+}
+
+.banner-prodotto .titolo h1 {
+  font-family: var(--font-principale);
+  font-size: clamp(34px, 6vw, 54px);
+  color: var(--colore-antracite);
+  margin: 0;
+  line-height: 1.1;
+}
+
+.banner-prodotto img {
   width: 100%;
   height: auto;
   display: block;
+  border-radius: 42px;
 }
 
-.testo-sovrapposto {
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  align-items: center;
-  text-align: center;
-  padding: 16px 20px 8px;
-  width: 100%;
-}
-
-.testo-sovrapposto h1 {
-  font-size: clamp(48px, 12vw, 150px);
-  color: #333333;
-  margin: 0;
-  line-height: 1.05;
-}
 
 /* ==========================================================================
    6. TITOLI E PARAGRAFI
@@ -442,49 +444,56 @@ button:active {
 }
 
 .carrello-flottante:hover .carrello-flottante-badge {
-background-color: #363535;
+  background-color: #363535;
 }
+
 .footer {
-display: flex;
-flex-direction: column;
-justify-content: center;
-align-items: center;
-gap: 16px;
-padding: 30px 20px;
-margin-top: 40px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 16px;
+  padding: 30px 20px;
+  margin-top: 40px;
 }
+
 /* ==========================================================================
 14. ADATTAMENTO SMARTPHONE
 ========================================================================== */
 @media (max-width: 768px) {
-.hero .tondi,
-.hero .ovali,
-.hero .rettangolo,
-.hero .bunny {
-flex-direction: column;
-gap: 12px;
-padding: 12px;
-border-bottom: 1px solid rgba(56, 49, 44, 0.12);
-}
-.sezione-con-foto {
-flex-direction: column;
-}
-.galleria-sinistra {
-flex-direction: row;
-flex-wrap: wrap;
-justify-content: center;
-flex: none;
-width: 100%;
-}
-.foto-sezione {
-width: 45%;
-max-width: 200px;
-height: 140px;
-}
-.carrello-flottante {
-right: 16px;
-bottom: 16px;
-width: 52px;
-height: 52px;
-}
+
+  .hero .tondi,
+  .hero .ovali,
+  .hero .rettangolo,
+  .hero .bunny {
+    flex-direction: column;
+    gap: 12px;
+    padding: 12px;
+    border-bottom: 1px solid rgba(56, 49, 44, 0.12);
+  }
+
+  .sezione-con-foto {
+    flex-direction: column;
+  }
+
+  .galleria-sinistra {
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    flex: none;
+    width: 100%;
+  }
+
+  .foto-sezione {
+    width: 45%;
+    max-width: 200px;
+    height: 140px;
+  }
+
+  .carrello-flottante {
+    right: 16px;
+    bottom: 16px;
+    width: 52px;
+    height: 52px;
+  }
 }
